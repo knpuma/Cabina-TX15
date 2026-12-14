@@ -1,6 +1,6 @@
 # Cabina TX15 · 0.8.7 · R8
 
-Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno**. Esta beta pública es para pruebas de banco. **No usar en vuelo.** La instalación reescribe el firmware y el cargador. Una interrupción puede impedir que la emisora arranque.
+Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno**.
 
 ## Descargas
 
