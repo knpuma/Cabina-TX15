@@ -15,8 +15,6 @@ Abre Cabina con la TX15 desconectada y el dron apagado. Utiliza una batería car
 ## Qué incluye
 
 - Arranque animado con todas las carátulas, cuatro entornos, diez pilotos y 44 recursos gráficos.
-- Icono compatible con Windows y comprobación de la revisión integrada en macOS.
-- R8 incluida para uso sin conexión. **Buscar actualizaciones** consulta el índice firmado de GitHub. En Mac, abre **Actualizar** en la portada. El canal actualiza el firmware de Cabina. Para actualizar la aplicación de escritorio, descarga el ZIP de tu sistema.
 - Bases reconocidas de EdgeTX para TX15 Max · 2.12.0 a 2.12.6, 2.12.0-rc1 y 3.0.0-rc1. Se conserva la base identificada. La prueba física de instalación y arranque se hizo desde Windows x64 con EdgeTX 2.12.4 y el firmware R8. Las nueve bases se han comprobado por software.
 
 ## Código y licencias
