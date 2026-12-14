@@ -2,6 +2,8 @@
 
 Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno**.
 
+[Guía de Cabina TX15](https://knpuma.github.io/Cabina-TX15/) · [Abrir la emisora virtual](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html)
+
 ## Descargas
 
 - [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/Cabina-TX15-Windows-x64-0.8.7-R8.zip) · Extrae todo el ZIP, entra en la carpeta **Cabina** y haz doble clic en **Cabina TX15.exe**.
