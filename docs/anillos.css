@@ -1,0 +1,26 @@
+.tx-leds{position:absolute;inset:0;pointer-events:none}
+.tx-rim{position:absolute;left:20.33%;top:39.52%;width:19.1%;height:19.1%;border-radius:50%;box-shadow:0 0 12px color-mix(in srgb,var(--led) 65%,transparent),inset 0 0 11px color-mix(in srgb,var(--led) 55%,transparent)}
+.tx-rim.right{left:59.32%;top:39.45%}
+.tx-rim:before{content:'';position:absolute;inset:-1.6%;border-radius:50%;background:var(--led);mask-image:radial-gradient(closest-side,transparent 92%,#000 94%,#000 96.4%,transparent 98%)}
+/* Keep the diffuser still. Only the light underneath it rotates. */
+[data-lights=orbit] .tx-rim{box-shadow:0 0 11px color-mix(in srgb,var(--led) 33%,transparent),inset 0 0 10px color-mix(in srgb,var(--led) 26%,transparent)}
+[data-lights=orbit] .tx-rim:before{opacity:.42}
+[data-lights=orbit] .tx-rim i,.tx-sweep{display:none}
+[data-lights=orbit] .tx-sweep{
+ display:block;position:absolute;inset:-10%;border-radius:50%;
+ mask-image:radial-gradient(closest-side,transparent 64%,#0001 70%,#0004 77%,#0008 79%,#000 81%,#000 83%,#0008 85%,#0004 88%,#0001 94%,transparent 100%)
+}
+.tx-sweep:after{
+ content:'';position:absolute;inset:-2%;
+ background:conic-gradient(#fff 0%,color-mix(in srgb,var(--led) 40%,white) 2%,var(--led) 4%,transparent 9%,transparent 53%,color-mix(in srgb,var(--led) 20%,transparent) 67%,var(--led) 89%,color-mix(in srgb,var(--led) 56%,white) 97%,#fff 100%);
+ animation:tx-spin 3.4s linear infinite
+}
+.tx-rim.right .tx-sweep:after{animation-name:tx-spin-right}
+.tx-rim i{position:absolute;left:46%;top:46%;width:8%;height:8%;transform:rotate(calc(var(--step)*36deg)) translateY(-609%);border-radius:50%;background:radial-gradient(closest-side,#fff 2%,var(--led) 38%,transparent 100%);box-shadow:0 0 12px 3px var(--led);opacity:.2}
+.tx-leds b{position:absolute;top:62.33%;transform:translate(-50%,-50%);border-radius:50%;width:1.9%;height:1.9%;box-shadow:0 0 8px var(--led),inset 0 0 4px #fff9;background:var(--led);opacity:.91}
+.tx-rim{mix-blend-mode:screen}
+[data-lights=breathe] .tx-rim{animation:tx-wave 3.2s ease-in-out infinite}
+[data-lights=dark] .tx-leds{display:none}
+@keyframes tx-spin{to{transform:rotate(360deg)}}
+@keyframes tx-spin-right{from{transform:scaleX(-1) rotate(0)}to{transform:scaleX(-1) rotate(360deg)}}
+@keyframes tx-wave{0%,100%{opacity:.38}50%{opacity:1}}

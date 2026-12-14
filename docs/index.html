@@ -2,52 +2,115 @@
 <html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Conoce Cabina TX15 de CerdosVoladores. Prueba la emisora virtual, personaliza las carátulas y descarga el instalador para Windows x64 o Mac.">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Cabina TX15 · CerdosVoladores</title>
-<style>
-*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;color:#fffbfd;background:radial-gradient(ellipse 75% 620px at 85% 4%,#641b3e,transparent),#140e18;font:17px/1.53 system-ui,sans-serif;min-height:100vh}
-main{width:min(1100px,90%);margin:auto}nav,footer,.actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav{padding:24px 0;border-bottom:1px solid #fff2;font-size:15px}nav b{margin-right:auto;display:flex;align-items:center;gap:11px;font-size:19px;letter-spacing:-.03em}nav img{width:40px;height:40px;border-radius:50%}nav a,footer a{text-decoration:none}a{color:#ffbdd5;text-underline-offset:4px}a:hover{text-decoration:underline}a:focus-visible,summary:focus-visible{outline:3px solid #61fad2;outline-offset:5px}
-header,section,.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(25px,4vw,60px);align-items:center}header{padding:clamp(40px,6vw,80px) 0;grid-template-columns: .92fr 1.08fr}section{border-bottom:1px solid #fff2;padding:44px 0}article{align-self:start}h1,h2,p{margin:0 0 15px}h1{font-size:clamp(48px,6vw,80px);letter-spacing:-.065em;line-height:.98}h2{font-size:clamp(24px,2.4vw,31px);line-height:1.13;letter-spacing:-.035em}p,li{color:#e2cedb}small{display:block;color:#ffb1cf;letter-spacing:.13em;font-size:12px;font-weight:750;margin-bottom:12px}strong{color:#fff}header p{max-width:435px;margin:22px 0}figure{margin:0}figure img,article img{display:block;width:100%;border-radius:18px;border:1px solid #ffffff36;box-shadow:0 12px 30px #0f001444}article img{margin-top:24px}figure a,article a:has(img){display:block}figure a:hover img,article a:hover img{border-color:#ffb2cb}figcaption{font-size:14px;color:#dab4c7;margin-top:12px}
-.actions{gap:18px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;border-radius:30px;text-decoration:none;background:#ffb7ce;color:#240d1b;padding:12px 22px;font-weight:740;font-size:16px}.btn:hover{background:#ffdae7;text-decoration:none}
-aside{background:linear-gradient(115deg,#492038,#261728);border:1px solid #ffafca3a;border-radius:22px;padding:clamp(20px,3vw,36px)}aside p{margin-bottom:0}.pair{align-items:start;gap:26px;margin:24px 0}.pair p{margin-top:12px;font-size:16px}ol{margin:12px 0 0;padding-left:23px}li{margin:0 0 13px}li::marker{font-weight:bold;color:#ffbdd5}.wide{display:block}details{border-top:1px solid #fff2;padding:16px 0}summary{cursor:pointer;font-weight:650}details p{margin:12px 0 0}footer{justify-content:space-between;font-size:14px;color:#d9afc5;padding:30px 0 44px}
-@media(max-width:760px){header,section,.pair{grid-template-columns:1fr}nav{gap:18px;padding:18px 0}nav b{width:100%}header,section{padding:32px 0}figure img,article img{border-radius:12px}article+article{margin-top:14px}.pair{gap:20px}.reverse figure{order:2}.btn{font-size:15px;padding:11px 16px}.actions{gap:12px}body{font-size:16px}}
-</style>
+
+<meta name="theme-color" content="#f5f2e9"><link rel="icon" href="club.png">
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="anillos.css"><link rel="stylesheet" href="cabina.css">
+<script defer src="cabina.js"></script>
+<body>
+<nav class="bar wrap" aria-label="Principal">
+<a class="brand" href="./"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <path d="M14.4.4 9.6 4.1h2L10.3 7l4.8-4.1H13z"/>
+  <path fill-rule="evenodd" d="M8.9 6.5C7 3.1 4.2 3.8 1.8 5.4.4 6.3.2 6.3 1 7.6c.6 1.1 1.7 2.2 2.9 2.5a8.8 8.8 0 0 0-1.6 5C2.3 20.3 6.7 23 12 23s9.7-2.7 9.7-7.9c0-1.9-.6-3.5-1.6-5 1.2-.3 2.3-1.4 2.9-2.5.8-1.3.6-1.3-.8-2.2-2.4-1.6-5.2-2.3-7.1 1.1-1 .9-2 1.6-3.1 1.6s-2.1-.7-3.1-1.6ZM2.5 6.9c1.7-1.2 3.4-1.8 4.8-.1a9 9 0 0 0-2.4 1.9c-1-.3-1.8-1-2.4-1.8Zm19 0c-1.7-1.2-3.4-1.8-4.8-.1a9 9 0 0 1 2.4 1.9c1-.3 1.8-1 2.4-1.8ZM5.7 10.6c1.6-.8 3.4-1.2 5.5-1.2l-.5 3.4c-2 .1-4 .6-5.8 1.3zm12.6 0c-1.6-.8-3.4-1.2-5.5-1.2l.5 3.4c2 .1 4 .6 5.8 1.3zM12 14.2c-2.9 0-5 1.5-5 3.5s2.1 3.5 5 3.5 5-1.5 5-3.5-2.1-3.5-5-3.5Z"/>
+  <path d="M10 16.3v2.5m4-2.5v2.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+</svg>
+<span>CerdosVoladores</span></a>
+<div class="links"><a href="#guia">Guía</a><a href="#caratulas">Carátulas</a><a href="#descargas">Descargas</a></div>
+<a class="git" href="https://github.com/knpuma/Cabina-TX15">GitHub ↗</a>
+</nav>
 <main>
-<nav><b><img src="club.png" alt="">Cabina TX15</b><a href="#guia">Guía</a><a href="#descargas">Descargas</a><a href="Cabina-TX15.html">Emisora virtual ↗</a></nav>
-<header><div><small>CERDOSVOLADORES　/　R8</small><h1>Tu cabina<br>de vuelo</h1>
-<p>Explora la RadioMaster TX15 Max desde el navegador. Prueba las teclas, desliza el dedo por la pantalla y elige tu piloto sin conectar la emisora.</p>
-<div class="actions"><a class="btn" href="Cabina-TX15.html">Abrir emisora virtual →</a><a href="#descargas">Descargar</a></div></div>
-<figure><a href="Cabina-TX15.html"><img src="inicio.png" alt="Abrir la emisora virtual en Inicio con la carátula de CerdosVoladores"></a></figure></header>
-<aside id="descargas"><small>DESCARGAS　/　0.8.7 · R8</small><h2>Instala Cabina en tu TX15 Max</h2>
-<p>Para la RadioMaster TX15 Max con ExpressLRS interno. Cabina reconoce tu versión de EdgeTX y conserva la misma base.</p>
-<div class="pair">
-<div><a class="btn" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/Cabina-TX15-Windows-x64-0.8.7-R8.zip">Windows x64 ↓</a><p>Extrae todo el ZIP. Entra en la carpeta <strong>Cabina</strong> y haz doble clic en <strong>Cabina TX15.exe</strong>.</p></div>
-<div><a class="btn" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/Cabina-TX15-Mac-0.8.7-R8.zip">macOS 14 o posterior ↓</a><p>Abre el ZIP, arrastra <strong>Cabina TX15</strong> a Aplicaciones y ábrela desde allí. Compatible con Apple Silicon e Intel.</p></div>
+<header class="wrap debut">
+<div class="pitch">
+<div class="kicker"><i></i>RadioMaster TX15 Max　/　ELRS</div>
+<h1 aria-label="Cabina TX15">
+<svg viewBox="0 0 584 234" aria-hidden="true" fill="currentColor">
+<g transform="translate(36 4) skewX(-9)" fill-rule="evenodd">
+<path d="M92 42H60V29H35V85H60V70H92V92L72 112H19L0 93V19L19 0H92Z"/>
+<path d="M95 112L114 0H177L197 112H162L160 92H132L129 112ZM136 68H156L151 27H141Z"/>
+<path d="M203 0H278L296 18V44L284 55L297 67V94L279 112H203ZM237 25V44H262V25ZM237 67V87H263V67Z"/>
+<path d="M305 0H340V112H305Z"/>
+<path d="M349 112V0H385L411 53V0H443V112H408L381 56V112Z"/>
+<path d="M449 112L468 0H531L551 112H516L514 92H486L483 112ZM490 68H510L505 27H495Z" />
+</g>
+<g fill="var(--hot)" transform="translate(18 123) skewX(-9)">
+<path d="M0 0H93V29H63V110H28V29H0Z"/>
+<path d="M96 0H135L151 33L168 0H205L174 54L206 110H166L150 76L132 110H95L128 54Z"/>
+<path d="M211 16L241 0H269V110H233V37L211 48Z"/>
+<path d="M279 0H371V28H313V42H356L373 59V91L354 110H279V83H338V66H279Z"/>
+<path d="M390 110L420 0H479L449 110ZM461 110L491 0H525L495 110ZM507 110L537 0H550L520 110Z"/>
+</g></svg></h1>
+<p>Tu cabina de vuelo. Telemetría, modelos y controles táctiles en una interfaz para la TX15 Max.</p>
+<div class="actions"><a class="solid" href="Cabina-TX15.html">Probar la emisora <span>↗</span></a><a class="down" href="#descargas">Descargar <span>↓</span></a></div>
 </div>
-<p><a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/SHA256SUMS.txt">Huellas SHA-256</a>　·　<a href="https://github.com/knpuma/Cabina-TX15/releases/tag/v0.8.7">Publicación y código fuente</a></p></aside>
-<section id="guia"><div><small>PRIMEROS PASOS</small><h2>Prepara la emisora</h2>
-<ol><li>Abre Cabina con la TX15 desconectada y el dron apagado. Carga la batería y conecta el ordenador a la corriente.</li>
+<div class="product">
+<div class="disc"></div>
+<div class="grain"></div>
+<a class="radio" href="Cabina-TX15.html" aria-label="Abrir la TX15 interactiva" data-finish="red" data-lights="orbit">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+   <!-- Only the saturated red hardware is shaded. Keep neutrals, engravings
+        and white reflections intact. LEDs and the LCD are separate layers. -->
+   <filter id="tx-anodized" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+    <feColorMatrix in="SourceGraphic" result="metal" values="
+      0 0 0 0 0
+      0 0 0 0 0
+      0 0 0 0 0
+      2.5 -1.25 -1.25 0 -.31"/>
+    <feComponentTransfer in="SourceGraphic">
+     <feFuncR type="table" tableValues="0 .125 .25 .375 .465 .505 .565 .675 .89"/>
+     <feFuncG type="table" tableValues="0 .075 .16 .29 .435 .58 .725 .87 1"/>
+     <feFuncB type="table" tableValues="0 .08 .166 .294 .44 .59 .73 .87 1"/>
+    </feComponentTransfer>
+    <feComposite in2="metal" operator="in"/>
+    <feComposite in2="SourceGraphic" operator="over"/>
+   </filter>
+   <clipPath id="tx-mask" clipPathUnits="objectBoundingBox"><path transform="scale(.001)" d="M253 109 Q237 109 237 127 L237 150 Q237 165 252 166 L427 175 Q460 175 461 212 L461 269 L529 269 L529 212 Q529 175 565 175 L740 166 Q755 166 755 150 L755 126 Q755 109 739 109Z M155 423 Q155 268 317 266 H365 Q371 266 373 269 L620 269 Q622 266 628 266 L675 266 Q837 266 837 423 L837 669 Q837 743 826 777 Q789 886 642 889 H351 Q204 886 166 778 Q155 741 155 674Z"/></clipPath>
+   <clipPath id="tx-mask-alt" clipPathUnits="objectBoundingBox"><path transform="scale(.001)" d="M253 116 Q238 116 238 133 L238 157 Q238 171 252 173 L426 182 Q462 182 461 219 L461 269 L529 269 L529 220 Q529 182 565 182 L742 173 Q755 172 755 158 L755 130 Q755 116 739 116Z M156 423 Q156 268 317 266 H365 Q371 266 373 269 L620 269 Q622 266 628 266 L675 266 Q837 266 837 423 L837 669 Q837 743 826 777 Q789 886 642 889 H351 Q206 886 170 778 Q158 741 157 674Z"/></clipPath></defs></svg>
+<div class="shell"><img src="tx15-max-red.jpg" alt="RadioMaster TX15 Max granate" fetchpriority="high"></div>
+<div class="tx-leds"><div class="tx-rim"><span class="tx-sweep"></span></div><div class="tx-rim right"><span class="tx-sweep"></span></div>
+<b style="left:37.4%"></b><b style="left:41.3%"></b><b style="left:45.25%"></b><b style="left:53.1%"></b><b style="left:57.05%"></b><b style="left:61.05%"></b>
+</div><img class="lcd" src="cv0.png" alt=""></a>
+<div class="finish"><button aria-label="Granate" data-metal="red" aria-pressed="true"></button><button aria-label="Dorada" data-metal="gold" aria-pressed="false"></button><button aria-label="Negra" data-metal="black" aria-pressed="false"></button><span>Granate</span></div>
+</div>
+</header>
+<section class="dark" id="caratulas"><div class="wrap swatches">
+<div><small>01　/　Carátulas</small><h2>Tu radio, a tu manera.</h2>
+<p>Elige un entorno para ver cómo cambian el piloto, el fondo y los colores de la pantalla. En la emisora, abre <b>Ajustes → Carátulas</b> para añadir tu nombre y elegir entre diez pilotos por entorno.</p>
+<div class="themes"><button style="--hue:#ffb0ca" aria-pressed="true" data-color="0">Original</button><button style="--hue:#60baff" aria-pressed="false" data-color="1">Glaciar</button><button style="--hue:#29e9cc" aria-pressed="false" data-color="2">Abismo</button><button style="--hue:#bf94ff" aria-pressed="false" data-color="3">Distrito</button><button style="--hue:#ffb04f" aria-pressed="false" data-color="4">Hangar</button></div>
+<a class="more" href="Cabina-TX15.html#caratulas">Personalizar en el visor ↗</a></div>
+<a class="panel" href="Cabina-TX15.html#caratulas"><img id="face" src="cv0.png" alt="Vista de la carátula original"></a>
+</div></section>
+<section class="wrap book" id="guia">
+<small>02　/　Guía interactiva</small>
+<h2>Conoce los mandos.</h2>
+<div class="manual"><div class="steps">
+<details open name="tour" data-img="emisora" data-href=""><summary>Teclas y gestos</summary><p>Pulsa SYS, MDL o TELE y vuelve con RTN. Desliza desde arriba para abrir Ajustes, desde abajo para el Menú, desde la izquierda para Telemetría o desde la derecha para Modelos. Arrastra desde el centro para recorrer una lista.</p><a href="Cabina-TX15.html">Abrir la emisora ↗</a></details>
+<details name="tour" data-img="vuelo" data-href="#widgets"><summary>Telemetría y widgets</summary><p>Toca la batería, el enlace o los satélites para ampliar la gráfica. LOG identifica los datos de un vuelo ya grabado.</p><a href="Cabina-TX15.html#widgets">Ver el vuelo ↗</a></details>
+<details name="tour" data-img="reloj" data-href=""><summary>Tiempo de vuelo</summary><p>Mantén pulsado el reloj dos segundos. Elige Cancelar para conservar el tiempo o Restablecer para ponerlo a cero.</p><a href="Cabina-TX15.html">Probar el reloj ↗</a></details>
+<details name="tour" data-img="version" data-href="#creditos"><summary>Versión de EdgeTX</summary><p>Elige una base en el selector superior y compruébala en Ajustes → Versión. El visor funciona en el navegador sin modificar la emisora.</p><a href="Cabina-TX15.html#creditos">Ver los créditos ↗</a></details>
+</div><a id="example" href="Cabina-TX15.html"><img loading="lazy" src="emisora.png" alt="Abrir la emisora virtual"></a></div>
+</section>
+<section id="descargas"><div class="wrap downloads"><div><small>03　/　Descargas　·　0.8.8　R9</small><h2>Instala Cabina.</h2>
+<p>Para la RadioMaster TX15 Max con ExpressLRS interno. Cabina reconoce tu versión de EdgeTX y conserva la misma base. La R9 viene integrada en las dos descargas.</p>
+<div class="pair">
+<div><a class="btn" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/Cabina-TX15-Windows-x64-0.8.8-R9.zip">Windows x64 ↓</a><p>Extrae todo el ZIP. Entra en la carpeta <strong>Cabina</strong> y haz doble clic en <strong>Cabina TX15.exe</strong>.</p></div>
+<div><a class="btn" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/Cabina-TX15-Mac-0.8.8-R9.zip">macOS 14 o posterior ↓</a><p>Abre el ZIP, arrastra <strong>Cabina TX15</strong> a Aplicaciones y ábrela desde allí. Compatible con Apple Silicon e Intel.</p></div>
+</div>
+<p><a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/SHA256SUMS.txt">Huellas SHA-256</a>　·　<a href="https://github.com/knpuma/Cabina-TX15/releases/tag/v0.8.8">Publicación y código fuente</a></p></div>
+<div class="install"><h3>Antes de empezar</h3><ol><li>Abre Cabina con la TX15 desconectada y el dron apagado. Carga la batería y conecta el ordenador a la corriente.</li>
 <li>Cuando lo pida la aplicación, enciende la emisora, conecta el cable USB de datos y elige <strong>USB Storage (SD)</strong>.</li>
-<li>Pulsa <strong>Siguiente</strong> para guardar y verificar la copia de tus modelos, ajustes y calibración. Sigue la guía ilustrada del asistente para instalar la R8.</li></ol></div>
-<div><small>EMISORA VIRTUAL</small><h2>Prueba los controles</h2>
-<p>Elige la emisora granate, dorada o negra. Pulsa <strong>SYS</strong>, <strong>MDL</strong> o <strong>TELE</strong> y usa <strong>RTN</strong> para volver. Cambia a <strong>Pantalla</strong> para ver los menús en grande.</p>
-<p>Desliza desde el borde superior para abrir Ajustes, desde abajo para el Menú, desde la izquierda para Telemetría o desde la derecha para Modelos. Arrastra desde el centro para recorrer una lista.</p>
-<a href="Cabina-TX15.html">Probar los controles →</a></div></section>
-<section>
-<article><small>01　/　TELEMETRÍA → WIDGETS</small><h2>Consulta el vuelo</h2>
-<p>Toca la batería, el enlace o los satélites para ampliar la gráfica. En esta vista, LOG identifica las lecturas de un vuelo grabado.</p>
-<a href="Cabina-TX15.html#widgets"><img loading="lazy" src="vuelo.png" alt="Abrir los widgets con el registro de vuelo"></a></article>
-<article><small>02　/　INICIO → RELOJ</small><h2>Reinicia el contador</h2><p>Mantén pulsado el reloj dos segundos. Elige <strong>Cancelar</strong> para conservar el tiempo o <strong>Restablecer</strong> para ponerlo a cero.</p>
-<a href="Cabina-TX15.html"><img loading="lazy" src="reloj.png" alt="Ir a Inicio para probar la pulsación larga sobre el reloj"></a></article></section>
-<section class="reverse"><figure><a href="Cabina-TX15.html#caratulas"><img loading="lazy" src="pilotos.png" alt="Abrir carátulas"></a></figure>
-<div><small>03　/　AJUSTES → CARÁTULAS</small><h2>Reconoce tu emisora de un vistazo</h2><p>Pon tu nombre, elige un piloto y pulsa <strong>Aplicar</strong>. Además del rosa original, tienes Glaciar, Abismo, Distrito y Hangar, con diez pilotos por entorno.</p><a href="Cabina-TX15.html#caratulas">Explorar carátulas →</a></div></section>
-<section><div><small>04　/　AJUSTES → VERSIÓN</small><h2>Comprueba la versión</h2><p>En la emisora virtual, elige una base de EdgeTX en el selector superior y comprueba la versión en pantalla. El navegador simula los controles sin modificar tu radio.</p><a href="Cabina-TX15.html#creditos">Ver la pantalla de versión →</a></div>
-<figure><a href="Cabina-TX15.html#creditos"><img loading="lazy" src="version.png" alt="Versión y créditos de Cabina"></a></figure></section>
-<section class="wide"><small>COMPATIBILIDAD Y TELEMETRÍA</small><h2>Preguntas frecuentes</h2>
-<details><summary>¿Qué versiones de EdgeTX reconoce?</summary><p>Las nueve bases comprobadas por software son 2.12.0 a 2.12.6, 2.12.0-rc1 y 3.0.0-rc1. La instalación y el arranque en una TX15 Max física se comprobaron desde Windows x64 con EdgeTX 2.12.4 y R8.</p></details>
+<li>Pulsa <strong>Siguiente</strong> para guardar y verificar la copia de tus modelos, ajustes y calibración. Sigue la guía ilustrada del asistente para instalar la R9.</li></ol></div></div></section>
+<section class="wrap faq"><small>04　/　Compatibilidad y telemetría</small><h2>Preguntas frecuentes.</h2><details><summary>¿Qué versiones de EdgeTX reconoce?</summary><p>Las nueve bases comprobadas por software son 2.12.0 a 2.12.6, 2.12.0-rc1 y 3.0.0-rc1. La instalación y el arranque en una TX15 Max física se comprobaron desde Windows x64 con EdgeTX 2.12.4 y R8. El brillo y la fluidez de R9 siguen pendientes de comprobación en la emisora.</p></details>
 <details><summary>¿Tengo que buscar sensores en la emisora?</summary><p>Cabina detecta en segundo plano los datos que recibe del modelo enlazado. En la emisora no tienes que instalar scripts ni widgets. Los guiones indican que falta una lectura reciente. Un valor de cero sí puede ser una lectura.</p></details>
 <details><summary>¿Qué compruebo en Betaflight si faltan datos?</summary><p>Con el dron desarmado y sin hélices, comprueba que la controladora recibe el voltaje y que la telemetría está activada. Si usas un receptor ELRS por UART, revisa Serial RX y CRSF en la <a href="https://www.expresslrs.org/quick-start/receivers/configuring-fc/">guía de ExpressLRS</a>. Los satélites requieren un GPS conectado y configurado. El contador de vuelo espera la confirmación de armado de Betaflight.</p></details>
 <details><summary>¿De dónde salen los datos del visor?</summary><p>El visor usa modelos de ejemplo y permite abrir registros locales. La muestra LOG es un extracto de <a href="https://review.px4.io/plot_app?log=416d124c-59c5-4d29-983a-b0c5cdf95b3a">Capsule Quad en PX4 Flight Review</a> bajo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Los interruptores, los sticks y los trims son ilustrativos.</p></details>
 </section>
-<footer><span>CerdosVoladores · Cabina TX15</span><a href="https://github.com/knpuma/Cabina-TX15">GitHub ↗</a><a href="Cabina-TX15.html">Abrir emisora virtual →</a></footer>
-</main></html>
+</main>
+<footer class="wrap"><a class="brand" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <path d="M14.4.4 9.6 4.1h2L10.3 7l4.8-4.1H13z"/>
+  <path fill-rule="evenodd" d="M8.9 6.5C7 3.1 4.2 3.8 1.8 5.4.4 6.3.2 6.3 1 7.6c.6 1.1 1.7 2.2 2.9 2.5a8.8 8.8 0 0 0-1.6 5C2.3 20.3 6.7 23 12 23s9.7-2.7 9.7-7.9c0-1.9-.6-3.5-1.6-5 1.2-.3 2.3-1.4 2.9-2.5.8-1.3.6-1.3-.8-2.2-2.4-1.6-5.2-2.3-7.1 1.1-1 .9-2 1.6-3.1 1.6s-2.1-.7-3.1-1.6ZM2.5 6.9c1.7-1.2 3.4-1.8 4.8-.1a9 9 0 0 0-2.4 1.9c-1-.3-1.8-1-2.4-1.8Zm19 0c-1.7-1.2-3.4-1.8-4.8-.1a9 9 0 0 1 2.4 1.9c1-.3 1.8-1 2.4-1.8ZM5.7 10.6c1.6-.8 3.4-1.2 5.5-1.2l-.5 3.4c-2 .1-4 .6-5.8 1.3zm12.6 0c-1.6-.8-3.4-1.2-5.5-1.2l.5 3.4c2 .1 4 .6 5.8 1.3zM12 14.2c-2.9 0-5 1.5-5 3.5s2.1 3.5 5 3.5 5-1.5 5-3.5-2.1-3.5-5-3.5Z"/>
+  <path d="M10 16.3v2.5m4-2.5v2.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+</svg>
+ CerdosVoladores</a><a href="https://radiomasterrc.com/products/tx15-max-radio-controller-elrs-m2">Fotos de RadioMaster ↗</a><a href="https://github.com/knpuma/Cabina-TX15">GitHub ↗</a></footer>
+</body></html>
