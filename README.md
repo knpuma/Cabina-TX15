@@ -4,13 +4,13 @@ Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno**.
 
 ## Descargas
 
-- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/Cabina-TX15-Windows-x64-0.8.7-R8.zip) · Extrae todo el ZIP y abre **0 - Primero.html**. La aplicación incluye .NET y carece de firma de editor.
-- [macOS 14 o posterior, Apple Silicon e Intel](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/Cabina-TX15-Mac-0.8.7-R8.zip) · Lee **Primera apertura.html**. Firma local, sin notarización de Apple.
+- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/Cabina-TX15-Windows-x64-0.8.7-R8.zip) · Extrae todo el ZIP, entra en la carpeta **Cabina** y haz doble clic en **Cabina TX15.exe**.
+- [macOS 14 o posterior, Apple Silicon e Intel](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/Cabina-TX15-Mac-0.8.7-R8.zip)
 - [Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.7/SHA256SUMS.txt) · Comprueba el ZIP antes de abrirlo.
 
 ## Antes de conectar la emisora
 
-Abre Cabina con la TX15 desconectada y el dron apagado. Utiliza una batería cargada, el ordenador conectado a la corriente y un cable USB de datos. Sigue el asistente y guarda una copia verificada de los modelos, ajustes y calibración. Si el sistema propone reparar o formatear una unidad, cancela y detente. Conserva la alimentación y la conexión USB hasta que la emisora muestre **Writing complete** en verde y el asistente indique **Terminado**.
+Abre Cabina con la TX15 desconectada y el dron apagado. Utiliza una batería cargada, el ordenador conectado a la corriente y un cable USB de datos. Sigue el asistente y guarda una copia verificada de los modelos, ajustes y calibración.
 
 ## Qué incluye
 
