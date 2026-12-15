@@ -21,7 +21,7 @@ group('data-color',b=>{
 })
 for(const el of document.querySelectorAll('.steps details'))el.ontoggle=()=>{
  if(!el.open)return
- $('#example').href='Cabina-TX15.html'+el.dataset.href
+ $('#example').href='Cabina-TX15.html?r=R16'+el.dataset.href
  $('#example img').src=el.dataset.img+'.png'
  $('#example img').alt=el.querySelector('summary').textContent
 }

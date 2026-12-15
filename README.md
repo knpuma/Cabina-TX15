@@ -2,7 +2,7 @@
 
 Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno** y **HelloRadioSky V15 Ultra**.
 
-[Guía e instalación](https://knpuma.github.io/Cabina-TX15/) · [Emisora virtual interactiva](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#instrumentos)
+[Guía e instalación](https://knpuma.github.io/Cabina-TX15/) · [Emisora virtual TX15 R16](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R16#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R16#instrumentos)
 
 ## Descargas
 
@@ -25,7 +25,7 @@ Descarga la aplicación V15 específica de la placa **v15**. Reconoce 17 imágen
 
 ## Las 55 carátulas de R16
 
-En **CerdosVoladores**, toca el rótulo de Inicio o abre **Ajustes → Carátulas**. Elige un color, selecciona un piloto y pulsa **Aplicar**. Cada uno de los cinco entornos incluye una carátula principal y diez pilotos. [Prueba las animaciones en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#caratulas).
+En **CerdosVoladores**, toca el rótulo de Inicio o abre **Ajustes → Carátulas**. Elige un color, selecciona un piloto y pulsa **Aplicar**. Cada uno de los cinco entornos incluye una carátula principal y diez pilotos. [Prueba las animaciones en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R16#caratulas).
 
 Los pilotos mueven las extremidades y los accesorios por separado. Prueba la bufanda de **Cumbre** en **Glaciar**. Si la radio acumula retrasos de dibujo, usa la imagen fija durante esa sesión.
 
