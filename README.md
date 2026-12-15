@@ -1,20 +1,29 @@
-# Cabina TX15 · 0.9.4 · R15
+# Cabina TX15 Max y V15 Ultra · 0.9.5 · R16
 
-Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno**.
+Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno** y **HelloRadioSky V15 Ultra**.
 
 [Guía e instalación](https://knpuma.github.io/Cabina-TX15/) · [Emisora virtual interactiva](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#instrumentos)
 
 ## Descargas
 
-Los pilotos se mueven sin dejar marcas y los fondos de las diez carátulas rosas tienen más detalle en sus cinco tonos. La R15 beta incluye los 44 recursos gráficos con las 55 carátulas animadas. No se necesitan versiones anteriores, modelos de ejemplo ni archivos de otros usuarios.
+Beta de banco sin prueba física de R16. Cambian la gráfica de batería, las miniaturas, la prioridad de las funciones RGB, el radar GPS, el horizonte, PAGE y la animación de apagado. Con el dron apagado y batería cargada, sigue la guía de tu emisora. La escritura abarca el programa y el cargador. Una interrupción puede requerir recuperación por DFU.
 
-- [Windows x64 · 0.9.4 R15](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-TX15-Windows-x64-0.9.4-R15.zip). Extrae todo el ZIP, entra en **Cabina** y abre **Cabina TX15.exe**.
-- [macOS 14 o posterior · Apple Silicon e Intel · 0.9.4 R15](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-TX15-Mac-0.9.4-R15.zip). Abre el ZIP y arrastra **Cabina TX15.app** a Aplicaciones. La guía incluida explica la primera apertura desde Privacidad y seguridad.
-- [Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/SHA256SUMS.txt).
+### RadioMaster TX15 Max
 
-Si ya tienes Cabina, **Buscar actualizaciones** permite preparar R15 con la emisora desconectada. La instalación en la emisora requiere después tu confirmación en el asistente.
+- [Windows x64 · 0.9.5 R16](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-TX15-Windows-x64-0.9.5-R16.zip). Extrae todo el ZIP, entra en **Cabina** y abre **Cabina TX15.exe**.
+- [macOS 14 o posterior · Apple Silicon e Intel · 0.9.5 R16](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-TX15-Mac-0.9.5-R16.zip). Abre el ZIP y arrastra **Cabina TX15.app** a Aplicaciones. La guía incluida explica la primera apertura desde Privacidad y seguridad.
+- [Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/SHA256SUMS.txt).
 
-## Las 55 carátulas de R15
+Si ya tienes Cabina TX15 0.9.4, pulsa **Buscar actualizaciones** con la emisora desconectada para preparar R16.
+
+### HelloRadioSky V15 Ultra
+
+Descarga la aplicación V15 específica de la placa **v15**. Reconoce 17 imágenes oficiales de 2.12.5, 2.12.6 y 3.0.0-rc1. Consulta la [guía V15](https://knpuma.github.io/Cabina-TX15/v15.html).
+
+- [Windows x64 · V15](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-V15-Windows-x64-0.9.5-R16.zip)
+- [Mac · V15](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-V15-Mac-0.9.5-R16.zip)
+
+## Las 55 carátulas de R16
 
 En **CerdosVoladores**, toca el rótulo de Inicio o abre **Ajustes → Carátulas**. Elige un color, selecciona un piloto y pulsa **Aplicar**. Cada uno de los cinco entornos incluye una carátula principal y diez pilotos. [Prueba las animaciones en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#caratulas).
 
@@ -30,7 +39,7 @@ Los pilotos mueven las extremidades y los accesorios por separado. Prueba la buf
 - **Ajustes → Interfaz** muestra cinco tarjetas con imagen, incluida **Instrumentos**. Se conservan las interfaces y carátulas anteriores.
 - Instrumentos ofrece ocho vistas: Panel, Batería, Radar GPS, Horizonte, Búsqueda, Resumen, Navegación y Localizador QR, con seis paletas.
 
-## Instalación y compatibilidad
+## Instalación y compatibilidad de TX15
 
 Abre Cabina con la TX15 desconectada y el dron apagado. Utiliza una batería cargada, el ordenador conectado a la corriente y un cable USB de datos. Sigue el asistente ilustrado y guarda la copia verificada de modelos, ajustes y calibración antes de instalar.
 
@@ -40,12 +49,20 @@ Cabina conserva la base compatible identificada: **2.12.0 a 2.12.6, 2.12.0-rc1 y
 
 ## Qué se ha comprobado
 
-Se han comprobado por software las 55 animaciones, las nueve bases, el reconocimiento de 112 compilaciones oficiales y la actualización desde entregas anteriores. La R15 es una beta de banco. Quedan pendientes las pruebas de esta revisión en una emisora física y en un PC Windows, la telemetría en vuelo y el uso prolongado. Mantén el cable conectado hasta que el asistente indique **Terminado**.
+Los instaladores han seleccionado la base correcta para 121 imágenes de TX15 y 17 de V15 en pruebas de software. El lector de EdgeTX Buddy comprobó la estructura de esas imágenes y las doce de destino. Quedan pendientes las pruebas en emisoras físicas y en Windows nativo, la telemetría en vuelo y el uso prolongado.
 
 ## Código y licencias
 
 El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx), bajo GPLv2. El kit contiene los árboles originales, los cambios y las instrucciones de reconstrucción. Las vistas de Instrumentos usan código y gráficos propios.
 
-- [Fuentes del firmware R15](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-TX15-Fuentes-R15.zip)
-- [Fuentes de Windows 0.9.4](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-Windows-0.9.4-fuentes.zip)
-- [Fuentes de macOS 0.9.4](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-Mac-0.9.4-fuentes.zip)
+### TX15
+
+- [Fuentes del firmware R16](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-TX15-Fuentes-R16.zip)
+- [Fuentes de Windows 0.9.5](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-TX15-Windows-0.9.5-fuentes.zip)
+- [Fuentes de macOS 0.9.5](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-TX15-Mac-0.9.5-fuentes.zip)
+
+### V15
+
+- [Fuentes del firmware R16](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-V15-Fuentes-R16.zip)
+- [Fuentes de Windows 0.9.5](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-V15-Windows-0.9.5-fuentes.zip)
+- [Fuentes de macOS 0.9.5](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-V15-Mac-0.9.5-fuentes.zip)

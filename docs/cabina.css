@@ -22,3 +22,11 @@ h1{margin:26px 0 22px -1.5%;width:102%}h1 svg{display:block;width:100%}p{margin:
 @media(max-width:369px){.solid,.down{gap:6px;font-size:13px}.actions{gap:15px}.solid{padding:10px}.kicker{font-size:10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:760px){.product{margin:0 auto 34px}.finish{bottom:-14%}.pitch p{margin-top:5px}}
+
+#descargas .downloads{align-items:start}
+#descargas .pair>div{border-top:1px solid #0006;padding-top:18px}
+#descargas .pair h3{margin:0 0 12px;font-size:clamp(22px,2.1vw,30px);letter-spacing:-.04em}
+#descargas .platforms{display:flex;flex-wrap:wrap;gap:8px}
+#descargas .platforms a{font-size:16px;min-height:44px}
+#descargas .pair p a{text-decoration:underline;text-underline-offset:3px}
+#descargas .install p{margin-bottom:20px}
