@@ -1,4 +1,4 @@
-# Cabina TX15 · 0.9.3 · R14
+# Cabina TX15 · 0.9.4 · R15
 
 Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno**.
 
@@ -6,15 +6,15 @@ Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno**.
 
 ## Descargas
 
-La R14 beta incluye los 44 recursos gráficos con las 55 carátulas animadas. No se necesitan versiones anteriores, modelos de ejemplo ni archivos de otros usuarios.
+Los pilotos se mueven sin dejar marcas y los fondos de las diez carátulas rosas tienen más detalle en sus cinco tonos. La R15 beta incluye los 44 recursos gráficos con las 55 carátulas animadas. No se necesitan versiones anteriores, modelos de ejemplo ni archivos de otros usuarios.
 
-- [Windows x64 · 0.9.3 R14](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.3/Cabina-TX15-Windows-x64-0.9.3-R14.zip). Extrae todo el ZIP, entra en **Cabina** y abre **Cabina TX15.exe**.
-- [macOS 14 o posterior · Apple Silicon e Intel · 0.9.3 R14](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.3/Cabina-TX15-Mac-0.9.3-R14.zip). Abre el ZIP y arrastra **Cabina TX15.app** a Aplicaciones. La guía incluida explica la primera apertura desde Privacidad y seguridad.
-- [Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.3/SHA256SUMS.txt).
+- [Windows x64 · 0.9.4 R15](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-TX15-Windows-x64-0.9.4-R15.zip). Extrae todo el ZIP, entra en **Cabina** y abre **Cabina TX15.exe**.
+- [macOS 14 o posterior · Apple Silicon e Intel · 0.9.4 R15](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-TX15-Mac-0.9.4-R15.zip). Abre el ZIP y arrastra **Cabina TX15.app** a Aplicaciones. La guía incluida explica la primera apertura desde Privacidad y seguridad.
+- [Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/SHA256SUMS.txt).
 
-Si ya tienes Cabina, **Buscar actualizaciones** permite preparar R14 con la emisora desconectada. La instalación en la emisora requiere después tu confirmación en el asistente.
+Si ya tienes Cabina, **Buscar actualizaciones** permite preparar R15 con la emisora desconectada. La instalación en la emisora requiere después tu confirmación en el asistente.
 
-## Las 55 carátulas de R14
+## Las 55 carátulas de R15
 
 En **CerdosVoladores**, toca el rótulo de Inicio o abre **Ajustes → Carátulas**. Elige un color, selecciona un piloto y pulsa **Aplicar**. Cada uno de los cinco entornos incluye una carátula principal y diez pilotos. [Prueba las animaciones en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#caratulas).
 
@@ -40,14 +40,12 @@ Cabina conserva la base compatible identificada: **2.12.0 a 2.12.6, 2.12.0-rc1 y
 
 ## Qué se ha comprobado
 
-La instalación desde Mac en una **TX15 Max con EdgeTX 2.12.4** conservó el modelo. El piloto rosa siguió animado al volver de Ajustes y Cumbre azul mantuvo su animación al reiniciar. La emisora confirmó la escritura en verde, aunque el Mac perdió la conexión antes de confirmar la expulsión. Mantén el cable conectado hasta que el asistente indique **Terminado**.
-
-Se han probado por software las 55 animaciones, las nueve bases, el reconocimiento de 112 compilaciones y la actualización desde entregas anteriores. La R14 sigue en beta para pruebas de banco. Falta ejecutar la aplicación 0.9.3 en un PC Windows y comprobar en hardware las demás carátulas y bases, la telemetría y la estabilidad prolongada.
+Se han comprobado por software las 55 animaciones, las nueve bases, el reconocimiento de 112 compilaciones oficiales y la actualización desde entregas anteriores. La R15 es una beta de banco. Quedan pendientes las pruebas de esta revisión en una emisora física y en un PC Windows, la telemetría en vuelo y el uso prolongado. Mantén el cable conectado hasta que el asistente indique **Terminado**.
 
 ## Código y licencias
 
 El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx), bajo GPLv2. El kit contiene los árboles originales, los cambios y las instrucciones de reconstrucción. Las vistas de Instrumentos usan código y gráficos propios.
 
-- [Fuentes del firmware R14](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.3/Cabina-TX15-Fuentes-R14.zip)
-- [Fuentes de Windows 0.9.3](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.3/Cabina-Windows-0.9.3-fuentes.zip)
-- [Fuentes de macOS 0.9.3](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.3/Cabina-Mac-0.9.3-fuentes.zip)
+- [Fuentes del firmware R15](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-TX15-Fuentes-R15.zip)
+- [Fuentes de Windows 0.9.4](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-Windows-0.9.4-fuentes.zip)
+- [Fuentes de macOS 0.9.4](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.4/Cabina-Mac-0.9.4-fuentes.zip)
