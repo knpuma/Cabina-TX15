@@ -18,12 +18,12 @@ Si ya tienes Cabina TX15 0.9.4, pulsa **Buscar actualizaciones** con la emisora 
 
 ### HelloRadioSky V15 Ultra · R17
 
-R17 aprovecha los 480 × 272 píxeles de la pantalla. Beta de banco pendiente de prueba física. Con la radio desconectada, pulsa **Buscar actualizaciones** y comprueba que la app indica R17 antes de conectar. El ZIP de la app 0.9.5.41 incluye [v15.cabina](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/v15.cabina) para preparar R17 sin conexión.
+Cabina V15 **0.9.5.42** incluye **R17** desde la primera apertura en Windows y Mac. Funciona sin conexión y aprovecha la pantalla completa de 480 × 272. Beta de banco pendiente de prueba física.
 
 Descarga la aplicación V15 específica de la placa **v15**. Reconoce 17 imágenes oficiales de 2.12.5, 2.12.6 y 3.0.0-rc1. Consulta la [guía V15](https://knpuma.github.io/Cabina-TX15/v15.html).
 
-- [Windows x64 · V15](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Windows-x64-R17.zip)
-- [Mac · V15](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Mac-R17.zip)
+- [Windows x64 · V15](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Windows-x64-R17.zip?v=0.9.5.42)
+- [Mac · V15](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Mac-R17.zip?v=0.9.5.42)
 
 ## Las 55 carátulas
 
@@ -66,5 +66,5 @@ El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx), bajo GPLv2. El
 ### V15
 
 - [Fuentes del firmware R17](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Fuentes-R17.zip)
-- [Fuentes de Windows 0.9.5.41](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Windows-0.9.5.41-fuentes.zip)
-- [Fuentes de macOS 0.9.5.41](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Mac-0.9.5.41-fuentes.zip)
+- [Fuentes de Windows 0.9.5.42](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Windows-0.9.5.42-fuentes.zip)
+- [Fuentes de macOS 0.9.5.42](https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Mac-0.9.5.42-fuentes.zip)
