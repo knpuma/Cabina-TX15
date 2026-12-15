@@ -1,29 +1,44 @@
-# Cabina TX15 · 0.8.8 · R9
+# Cabina TX15 · 0.9.1 · R12
 
 Interfaz de CerdosVoladores para **RadioMaster TX15 Max con ELRS interno**.
 
-[Guía de Cabina TX15](https://knpuma.github.io/Cabina-TX15/) · [Abrir la emisora virtual](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html)
+[Guía e instalación](https://knpuma.github.io/Cabina-TX15/) · [Emisora virtual interactiva](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html#instrumentos)
 
 ## Descargas
 
-- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/Cabina-TX15-Windows-x64-0.8.8-R9.zip) · Extrae todo el ZIP, entra en la carpeta **Cabina** y haz doble clic en **Cabina TX15.exe**.
-- [macOS 14 o posterior, Apple Silicon e Intel](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/Cabina-TX15-Mac-0.8.8-R9.zip)
-- [Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/SHA256SUMS.txt) · Comprueba el ZIP antes de abrirlo.
+La R12 y sus 44 recursos gráficos vienen incluidos. No se necesitan versiones anteriores, modelos de ejemplo ni archivos de otros usuarios.
 
-## Antes de conectar la emisora
+- [Windows x64 · 0.9.1 R12](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.1/Cabina-TX15-Windows-x64-0.9.1-R12.zip). Extrae todo el ZIP, entra en **Cabina** y abre **Cabina TX15.exe**.
+- [macOS 14 o posterior · Apple Silicon e Intel · 0.9.1 R12](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.1/Cabina-TX15-Mac-0.9.1-R12.zip). Abre el ZIP y arrastra **Cabina TX15.app** a Aplicaciones. La guía incluida explica la primera apertura desde Privacidad y seguridad.
+- [Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.1/SHA256SUMS.txt).
 
-Abre Cabina con la TX15 desconectada y el dron apagado. Utiliza una batería cargada, el ordenador conectado a la corriente y un cable USB de datos. Sigue el asistente y guarda una copia verificada de los modelos, ajustes y calibración.
+Si ya tienes Cabina, **Buscar actualizaciones** permite preparar R12 con la emisora desconectada. La instalación en la emisora requiere después tu confirmación en el asistente.
 
-## Qué incluye
+## Novedades R12
 
-- La R9 viene integrada en ambos instaladores. Los aros de los gimbals alcanzan el brillo máximo al paso de la órbita. La vuelta dura 3,4 segundos y el refresco está configurado a 50 Hz.
-- Arranque animado con todas las carátulas, cuatro entornos, diez pilotos y 44 recursos gráficos.
-- Bases reconocidas de EdgeTX para TX15 Max · 2.12.0 a 2.12.6, 2.12.0-rc1 y 3.0.0-rc1. Se conserva la base identificada. Las nueve bases de R9 se han comprobado por software. La instalación física desde Windows x64 se probó con R8 sobre EdgeTX 2.12.4. El brillo y la fluidez de R9 están pendientes de comprobación en la emisora.
+- El color del tema y la órbita de los gimbals tienen prioridad sobre los efectos Lua mientras se muestra Cabina. Los scripts siguen ejecutándose y recuperan el control de los LED al volver a la vista clásica o abrir una herramienta nativa.
+- Las listas se desplazan con la rueda física, también después de usar el dedo. RTN permite volver.
+- **Ajustes → Interfaz** muestra cinco tarjetas con imagen, incluida **Instrumentos**. Se conservan las interfaces y carátulas anteriores.
+- Instrumentos ofrece ocho vistas: Panel, Batería, Radar GPS, Horizonte, Búsqueda, Resumen, Navegación y Localizador QR, con seis paletas.
+
+## Instalación y compatibilidad
+
+Abre Cabina con la TX15 desconectada y el dron apagado. Utiliza una batería cargada, el ordenador conectado a la corriente y un cable USB de datos. Sigue el asistente ilustrado y guarda la copia verificada de modelos, ajustes y calibración antes de instalar.
+
+Cabina conserva la base compatible identificada: **2.12.0 a 2.12.6, 2.12.0-rc1 y 3.0.0-rc1**. Reconoce además **112 compilaciones oficiales CloudBuild** con opciones predeterminadas o solo cambio de idioma. Las compilaciones con otras opciones requieren verificación. Si hace falta, **Guardar diagnóstico ZIP** reúne los archivos técnicos sin incluir modelos, ajustes ni registros de vuelo.
+
+**3.0.0-RM-Build no es compatible.** Es una compilación de fábrica distinta de 3.0.0-rc1. Consulta la [guía de compatibilidad](https://knpuma.github.io/Cabina-TX15/compatibilidad.html) para actualizar primero a una base oficial compatible.
+
+## Qué se ha comprobado
+
+R12 se ha instalado desde Mac y probado en una **TX15 Max con EdgeTX 2.12.4**: arranque con el modelo conservado, cambio de color y órbita de ambos gimbals, rueda física después del uso táctil, RTN y acceso a Instrumentos. Las nueve bases y las 112 compilaciones reconocidas se han comprobado por software.
+
+La aplicación Windows mantiene el arranque corregido y el mismo runtime de la versión probada. Su catálogo, recursos y actualización a R12 se han comprobado automáticamente; la aplicación **0.9.1 aún no se ha ejecutado físicamente en Windows**. La telemetría real, la estabilidad prolongada y las otras bases físicas siguen pendientes. La entrega continúa en beta.
 
 ## Código y licencias
 
-Las fuentes correspondientes a esta entrega se encuentran en los archivos adjuntos de la publicación. El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx) bajo GPLv2 e incluye los árboles originales, los cambios y las instrucciones de reconstrucción.
+El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx), bajo GPLv2. El kit contiene los árboles originales, los cambios y las instrucciones de reconstrucción. Las vistas de Instrumentos usan código y gráficos propios.
 
-- [Fuentes del firmware R9](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/Cabina-TX15-Fuentes-R9.zip)
-- [Fuentes de Windows](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/Cabina-Windows-0.8.8-fuentes.zip)
-- [Fuentes de macOS](https://github.com/knpuma/Cabina-TX15/releases/download/v0.8.8/Cabina-Mac-0.8.8-fuentes.zip)
+- [Fuentes del firmware R12](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.1/Cabina-TX15-Fuentes-R12.zip)
+- [Fuentes de Windows 0.9.1](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.1/Cabina-Windows-0.9.1-fuentes.zip)
+- [Fuentes de macOS 0.9.1](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.1/Cabina-Mac-0.9.1-fuentes.zip)
