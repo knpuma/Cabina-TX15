@@ -30,3 +30,22 @@ h1{margin:26px 0 22px -1.5%;width:102%}h1 svg{display:block;width:100%}p{margin:
 #descargas .platforms a{font-size:16px;min-height:44px}
 #descargas .pair p a{text-decoration:underline;text-underline-offset:3px}
 #descargas .install p{margin-bottom:20px}
+
+#dragonfly{background:#121015;color:#fff4fb;border-bottom:1px solid #fff2}
+#dragonfly small{color:#6af4ec;letter-spacing:.08em}
+#dragonfly h2{margin-top:22px}
+#dragonfly .more{color:#70eee8}
+.df-bar,.df-pick{display:flex;align-items:center;gap:8px}
+.df-pick button,#freeze{font-weight:620;font-size:15px;letter-spacing:-.02em;color:#d0c9d4;padding:10px 20px;border:1px solid #fff3;border-radius:32px}
+.df-pick button[aria-pressed=true]{background:#78faf0;color:#17111c;border-color:transparent}
+.df-demo .df-pick button[aria-pressed=true]{background:#fff3fa}
+.df-bar{justify-content:space-between;margin-bottom:14px}
+.df-bar button,#freeze{font-size:13px;padding:8px 16px}
+#freeze{border:0;text-decoration:underline;text-underline-offset:4px;padding-right:2px}
+.df-frame{aspect-ratio:1.5;display:grid;align-items:center;background:#080608;border-radius:15px;overflow:hidden;outline:1px solid #fff3}
+.df-frame canvas{display:block;width:100%;height:auto}
+.df-demo p{font-size:15px;margin:16px 0 0}
+#dragonfly .themes{margin:19px 0 30px}
+#dragonfly .swatches{gap:5%}
+#dragonfly .df-pick[aria-label=Piloto]{margin-top:24px}
+@media(max-width:760px){#dragonfly .swatches{gap:24px}#dragonfly .df-pick button{padding:9px 16px}}

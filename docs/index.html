@@ -3,12 +3,12 @@
 <meta name="description" content="Conoce Cabina para TX15 Max y V15 Ultra de CerdosVoladores. Prueba la emisora virtual, personaliza las carátulas y descarga el instalador para Windows x64 o Mac.">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Cabina · TX15 Max R16 y V15 Ultra R17 · CerdosVoladores</title>
+<title>Cabina · TX15 Max R17 y V15 Ultra R18 · CerdosVoladores</title>
 
 <meta name="theme-color" content="#f5f2e9"><link rel="icon" href="club.png">
 <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="anillos.css"><link rel="stylesheet" href="cabina.css">
-<script defer src="cabina.js?r=R16"></script>
+<link rel="stylesheet" href="anillos.css"><link rel="stylesheet" href="cabina.css?v=096">
+<script defer src="dragonfly/player.js"></script><script defer src="cabina.js?r=R17"></script>
 <body>
 <nav class="bar wrap" aria-label="Principal">
 <a class="brand" href="./"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -41,13 +41,13 @@
 <path d="M279 0H371V28H313V42H356L373 59V91L354 110H279V83H338V66H279Z"/>
 <path d="M390 110L420 0H479L449 110ZM461 110L491 0H525L495 110ZM507 110L537 0H550L520 110Z"/>
 </g></svg></h1>
-<p>R17 para HelloRadioSky V15 Ultra y R16 para RadioMaster TX15 Max. Explora las 55 carátulas animadas con el visor de la TX15.</p>
-<div class="actions"><a class="solid" href="Cabina-TX15.html?r=R16">Probar la TX15 R16 <span>↗</span></a><a class="down" href="#descargas">Descargar <span>↓</span></a></div>
+<p>Conoce a <a href="#dragonfly">Vega, Kira y Alba</a>, las pilotos de Dragonfly FPV. Ya en TX15 Max R17 y V15 Ultra R18.</p>
+<div class="actions"><a class="solid" href="Cabina-TX15.html?r=R17">Probar la TX15 R17 <span>↗</span></a><a class="down" href="#descargas">Descargar <span>↓</span></a></div>
 </div>
 <div class="product">
 <div class="disc"></div>
 <div class="grain"></div>
-<a class="radio" href="Cabina-TX15.html?r=R16" aria-label="Abrir la TX15 interactiva" data-finish="red" data-lights="orbit">
+<a class="radio" href="Cabina-TX15.html?r=R17" aria-label="Abrir la TX15 interactiva" data-finish="red" data-lights="orbit">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
    <!-- Only the saturated red hardware is shaded. Keep neutrals, engravings
         and white reflections intact. LEDs and the LCD are separate layers. -->
@@ -74,38 +74,51 @@
 <div class="finish"><button aria-label="Granate" data-metal="red" aria-pressed="true"></button><button aria-label="Dorada" data-metal="gold" aria-pressed="false"></button><button aria-label="Negra" data-metal="black" aria-pressed="false"></button><span>Granate</span></div>
 </div>
 </header>
+<section id="dragonfly" class="dark">
+<div class="wrap swatches">
+<div><small>DRAGONFLY FPV　 /　 FEMALE PILOTS</small>
+<h2>Elige tu piloto.</h2>
+<p>Las alas de Vega, el dron de Kira o la bufanda de Alba. Prueba los cinco entornos y compara cómo quedan en cada pantalla.</p>
+<div class="df-pick" role="group" aria-label="Piloto"><button aria-pressed="true" data-girl="0">Vega</button><button aria-pressed="false" data-girl="1">Kira</button><button aria-pressed="false" data-girl="2">Alba</button></div>
+<div class="themes" role="group" aria-label="Entorno de Dragonfly"><button style="--hue:#ffb0ca" aria-pressed="true" data-sky="0">Original</button><button style="--hue:#60baff" aria-pressed="false" data-sky="1">Glaciar</button><button style="--hue:#29e9cc" aria-pressed="false" data-sky="2">Abismo</button><button style="--hue:#bf94ff" aria-pressed="false" data-sky="3">Distrito</button><button style="--hue:#ffb04f" aria-pressed="false" data-sky="4">Hangar</button></div>
+<a class="more" id="try-df" href="Cabina-TX15.html?r=R17#dragonfly">Abrir en la TX15 interactiva ↗</a>
+</div>
+<div class="df-demo"><div class="df-bar"><div class="df-pick" role="group" aria-label="Pantalla"><button data-lcd="tx" aria-pressed="true">TX15</button><button data-lcd="v" aria-pressed="false">V15</button></div><button id="freeze" aria-label="Pausar animación">Pausar</button></div>
+<div class="df-frame"><canvas id="df-film" width="960" height="640" role="img" aria-label="Vega en Original"></canvas></div>
+<p>Toca el rótulo de Inicio en CerdosVoladores y abre <b>Dragonfly</b>. Elige un color y toca la piloto. Para volver, pulsa <b>Mis carátulas</b>.</p></div>
+</div></section>
 <section class="dark" id="caratulas"><div class="wrap swatches">
 <div><small>01　/　Carátulas</small><h2>Tu radio, a tu manera.</h2>
-<p>Cada entorno tiene diez pilotos y una carátula principal. Para ver la bufanda de Cumbre en movimiento, abre el visor, elige <b>Glaciar</b>, toca <b>Cumbre</b> y pulsa <b>Aplicar</b>. En la emisora, toca el rótulo de Inicio para cambiar de piloto o añadir tu nombre.</p>
+<p>Cada entorno tiene una carátula principal, diez pilotos del club y tres pilotos de Dragonfly. Para ver la bufanda de Cumbre en movimiento, abre el visor, elige <b>Glaciar</b>, toca <b>Cumbre</b> y pulsa <b>Aplicar</b>. En la emisora, toca el rótulo de Inicio para cambiar de piloto o añadir tu nombre.</p>
 <div class="themes"><button style="--hue:#ffb0ca" aria-pressed="true" data-color="0">Original</button><button style="--hue:#60baff" aria-pressed="false" data-color="1">Glaciar</button><button style="--hue:#29e9cc" aria-pressed="false" data-color="2">Abismo</button><button style="--hue:#bf94ff" aria-pressed="false" data-color="3">Distrito</button><button style="--hue:#ffb04f" aria-pressed="false" data-color="4">Hangar</button></div>
-<a class="more" href="Cabina-TX15.html?r=R16#caratulas">Probar las animaciones ↗</a></div>
-<a class="panel" href="Cabina-TX15.html?r=R16#caratulas"><img id="face" src="cv0.png" alt="Vista de la carátula original"></a>
+<a class="more" href="Cabina-TX15.html?r=R17#caratulas">Probar las animaciones ↗</a></div>
+<a class="panel" href="Cabina-TX15.html?r=R17#caratulas"><img id="face" src="cv0.png" alt="Vista de la carátula original"></a>
 </div></section>
 <section class="wrap book" id="guia">
 <small>02　/　Guía interactiva</small>
 <h2>Conoce los mandos.</h2>
 <div class="manual"><div class="steps">
-<details open name="tour" data-img="emisora" data-href=""><summary>Teclas y gestos</summary><p>Pulsa SYS, MDL o TELE y vuelve con RTN. Desde Inicio, PAGE abre Canales con la configuración inicial. Pulsa el botón de encendido para ver la despedida y vuelve a pulsarlo para cancelar. Desliza desde arriba para abrir Ajustes, desde abajo para el Menú, desde la izquierda para Telemetría o desde la derecha para Modelos. Recorre las listas con la rueda física o arrastrando desde el centro de la pantalla.</p><a href="Cabina-TX15.html?r=R16">Abrir la emisora ↗</a></details>
-<details name="tour" data-img="vuelo" data-href="#widgets"><summary>Telemetría y widgets</summary><p>Toca la batería, el enlace o los satélites para ampliar la gráfica. La batería muestra hasta cinco minutos de vuelo. LOG identifica los datos de un vuelo ya grabado.</p><a href="Cabina-TX15.html?r=R16#widgets">Ver el vuelo ↗</a></details>
-<details name="tour" data-img="reloj" data-href=""><summary>Tiempo de vuelo</summary><p>Mantén pulsado el reloj dos segundos. Elige Cancelar para conservar el tiempo o Restablecer para ponerlo a cero.</p><a href="Cabina-TX15.html?r=R16">Probar el reloj ↗</a></details>
-<details name="tour" data-img="version" data-href="#creditos"><summary>Versión de EdgeTX</summary><p>Elige una base en el selector superior y compruébala en Ajustes → Versión. El visor funciona en el navegador sin modificar la emisora.</p><a href="Cabina-TX15.html?r=R16#creditos">Ver los créditos ↗</a></details>
-</div><a id="example" href="Cabina-TX15.html?r=R16"><img loading="lazy" src="emisora.png" alt="Abrir la emisora virtual"></a></div>
+<details open name="tour" data-img="emisora" data-href=""><summary>Teclas y gestos</summary><p>Pulsa SYS, MDL o TELE y vuelve con RTN. Desde Inicio, PAGE abre Canales con la configuración inicial. Pulsa el botón de encendido para ver la despedida y vuelve a pulsarlo para cancelar. Desliza desde arriba para abrir Ajustes, desde abajo para el Menú, desde la izquierda para Telemetría o desde la derecha para Modelos. Recorre las listas con la rueda física o arrastrando desde el centro de la pantalla.</p><a href="Cabina-TX15.html?r=R17">Abrir la emisora ↗</a></details>
+<details name="tour" data-img="vuelo" data-href="#widgets"><summary>Telemetría y widgets</summary><p>Toca la batería, el enlace o los satélites para ampliar la gráfica. La batería muestra hasta cinco minutos de vuelo. LOG identifica los datos de un vuelo ya grabado.</p><a href="Cabina-TX15.html?r=R17#widgets">Ver el vuelo ↗</a></details>
+<details name="tour" data-img="reloj" data-href=""><summary>Tiempo de vuelo</summary><p>Mantén pulsado el reloj dos segundos. Elige Cancelar para conservar el tiempo o Restablecer para ponerlo a cero.</p><a href="Cabina-TX15.html?r=R17">Probar el reloj ↗</a></details>
+<details name="tour" data-img="version" data-href="#creditos"><summary>Versión de EdgeTX</summary><p>Elige una base en el selector superior y compruébala en Ajustes → Versión. El visor funciona en el navegador sin modificar la emisora.</p><a href="Cabina-TX15.html?r=R17#creditos">Ver los créditos ↗</a></details>
+</div><a id="example" href="Cabina-TX15.html?r=R17"><img loading="lazy" src="emisora.png" alt="Abrir la emisora virtual"></a></div>
 </section>
-<section id="descargas"><div class="wrap downloads"><div><small>03　/　Descargas　·　TX15 R16　/　V15 R17</small><h2>Instala Cabina.</h2>
-<p>Elige tu emisora. Cada descarga incluye el firmware y las 55 carátulas. R16 añade la gráfica de batería de cinco minutos, miniaturas de modelos y el apagado animado.</p>
+<section id="descargas"><div class="wrap downloads"><div><small>03　/　Descargas　·　TX15 R17　/　V15 R18</small><h2>Instala Cabina.</h2>
+<p>Cabina 0.9.6 incluye el firmware y las 70 carátulas. Si ya tienes la versión anterior, pulsa <b>Buscar actualizaciones</b> con la emisora desconectada.</p>
 <div class="pair">
-<div><h3>RadioMaster TX15 Max · R16</h3><div class="platforms"><a class="btn" aria-label="TX15 para Windows x64" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-TX15-Windows-x64-0.9.5-R16.zip">Windows x64 ↓</a><a class="btn" aria-label="TX15 para macOS" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.5/Cabina-TX15-Mac-0.9.5-R16.zip">macOS ↓</a></div>
-<p>ELRS interno · 121 imágenes reconocidas. Si ya tienes Cabina TX15 0.9.4, desconecta la radio y pulsa <b>Buscar actualizaciones</b>.</p><p><a href="compatibilidad.html">¿Tienes 3.0.0-RM-Build? Consulta la guía →</a></p></div>
-<div id="v15"><h3>HelloRadioSky V15 Ultra · R17</h3><div class="platforms"><a class="btn" aria-label="V15 Ultra para Windows x64" href="https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Windows-x64-R17.zip?v=0.9.5.42">Windows x64 ↓</a><a class="btn" aria-label="V15 Ultra para macOS" href="https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/Cabina-V15-Mac-R17.zip?v=0.9.5.42">macOS ↓</a></div>
-<p>Cabina V15 0.9.5.42 ya incluye <b>R17</b>. Funciona sin conexión desde la primera apertura y aprovecha los 480 × 272 píxeles de la pantalla.</p><p><a href="v15.html">Guía V15 →</a></p></div>
-</div><p><a href="https://github.com/knpuma/Cabina-TX15/releases/download/v15-r17/SHA256SUMS.txt?v=0.9.5.42">Huellas SHA-256</a>　·　<a href="https://github.com/knpuma/Cabina-TX15/releases/tag/v15-r17">Novedades y código fuente</a></p></div>
-<div class="install"><h3>Antes de empezar</h3><p><b>Beta de banco. R17 sigue pendiente de prueba física.</b> Mantén el dron apagado. Una interrupción al escribir el firmware y el cargador puede requerir recuperación mediante DFU.</p><ol><li>En Windows x64, extrae el ZIP completo y abre la aplicación de la carpeta Cabina. En macOS 14 o posterior, copia la app a Aplicaciones. Compatible con Intel y Apple Silicon.</li><li>Abre Cabina con la emisora desconectada y el dron apagado. Carga la batería y conecta el ordenador a la corriente.</li>
+<div><h3>RadioMaster TX15 Max · R17</h3><div class="platforms"><a class="btn" aria-label="TX15 para Windows x64" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.6/Cabina-TX15-Windows-x64-R17.zip">Windows x64 ↓</a><a class="btn" aria-label="TX15 para macOS" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.6/Cabina-TX15-Mac-R17.zip">macOS ↓</a></div>
+<p>ELRS interno · 121 imágenes reconocidas.</p><p><a href="compatibilidad.html">¿Tienes 3.0.0-RM-Build? Consulta la guía →</a></p></div>
+<div id="v15"><h3>HelloRadioSky V15 Ultra · R18</h3><div class="platforms"><a class="btn" aria-label="V15 Ultra para Windows x64" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.6/Cabina-V15-Windows-x64-R18.zip">Windows x64 ↓</a><a class="btn" aria-label="V15 Ultra para macOS" href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.6/Cabina-V15-Mac-R18.zip">macOS ↓</a></div>
+<p>Cabina V15 0.9.6 ya incluye <b>R18</b>. Funciona sin conexión desde la primera apertura y aprovecha los 480 × 272 píxeles de la pantalla.</p><p><a href="v15.html">Guía V15 →</a></p></div>
+</div><p><a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.6/SHA256SUMS.txt">Huellas SHA-256</a>　·　<a href="https://github.com/knpuma/Cabina-TX15/releases/tag/v0.9.6">Novedades y código fuente</a></p></div>
+<div class="install"><h3>Antes de empezar</h3><p><b>Beta de banco. Ambas revisiones están pendientes de prueba física.</b> Mantén el dron apagado. Una interrupción al escribir el firmware y el cargador puede requerir recuperación mediante DFU.</p><ol><li>En Windows x64, extrae el ZIP completo y abre la aplicación de la carpeta Cabina. En macOS 14 o posterior, copia la app a Aplicaciones. Compatible con Intel y Apple Silicon.</li><li>Abre Cabina con la emisora desconectada y el dron apagado. Carga la batería y conecta el ordenador a la corriente.</li>
 <li>Cuando lo pida la aplicación, enciende la emisora, conecta el cable USB de datos y elige <strong>USB Storage (SD)</strong>.</li>
 <li>Pulsa <strong>Siguiente</strong> para guardar y verificar la copia de tus modelos, ajustes y calibración. Sigue la guía ilustrada del asistente para instalar la revisión de tu emisora.</li>
 <li>Cuando la emisora indique <strong>Writing complete</strong> en verde, pulsa <strong>Veo la barra verde</strong>. Espera a que Cabina indique <strong>Terminado</strong> antes de retirar el USB.</li></ol></div></div></section>
 <section class="wrap faq"><small>04　/　Compatibilidad y telemetría</small><h2>Preguntas frecuentes.</h2><details><summary>¿Qué versiones de EdgeTX reconoce?</summary><p>En TX15 se reconocen nueve bases de GitHub y 112 imágenes CloudBuild de 2.12.0 a 2.12.6, 2.12.0-rc1 y 3.0.0-rc1. En V15 se reconocen tres imágenes de GitHub y 14 de CloudBuild de 2.12.5, 2.12.6 y 3.0.0-rc1. Cabina verifica la imagen exacta y conserva la versión base. Instala su propia compilación en español. Una compilación personalizada puede quedar fuera aunque muestre el mismo número.</p></details>
-<details><summary>¿Qué pruebas han pasado R16 y R17?</summary><p>En V15 R17 se han comprobado por software la distribución de pantalla, los textos y la selección de los tres destinos de firmware. Falta validar R17 en una V15 física. En R16, el lector de EdgeTX Buddy ha procesado las 138 imágenes de origen y los doce destinos. Los dos instaladores han comprobado por software la selección de la base y el rechazo de imágenes alteradas y de la otra placa. Quedan pendientes las pruebas de R16 con hardware, la aplicación en Windows, la telemetría en vuelo y el uso prolongado. El visor reproduce la interfaz R16 de la TX15 Max en el navegador.</p></details>
-<details><summary>¿Dónde está la nueva interfaz Instrumentos?</summary><p>Tras instalar Cabina, abre Ajustes → Interfaz → Instrumentos o Telemetría → Instrumentos en la emisora. Añade ocho vistas de vuelo, batería, GPS, horizonte y localización, con seis paletas. Se conservan las interfaces y carátulas anteriores. Instrumentos aparece como quinta tarjeta con imagen en el mosaico de interfaces. Su acceso y vuelta se han probado en una TX15 Max. La telemetría real sigue pendiente de prueba y esta entrega continúa en beta. <a href="Cabina-TX15.html?r=R16#instrumentos">Probar Instrumentos en el visor interactivo ↗</a>.</p></details>
+<details><summary>¿Qué pruebas han pasado R17 y R18?</summary><p>Hemos comprobado las 15 animaciones en el simulador de ambas pantallas y verificado los paquetes de Windows x64 y macOS. Queda por probar la fluidez en las emisoras físicas, el uso prolongado, la telemetría en vuelo y el proceso completo en un PC con Windows.</p></details>
+<details><summary>¿Dónde está la nueva interfaz Instrumentos?</summary><p>Tras instalar Cabina, abre Ajustes → Interfaz → Instrumentos o Telemetría → Instrumentos en la emisora. Añade ocho vistas de vuelo, batería, GPS, horizonte y localización, con seis paletas. Se conservan las interfaces y carátulas anteriores. Instrumentos aparece como quinta tarjeta con imagen en el mosaico de interfaces. Su acceso y vuelta se han probado en una TX15 Max. La telemetría real sigue pendiente de prueba y esta entrega continúa en beta. <a href="Cabina-TX15.html?r=R17#instrumentos">Probar Instrumentos en el visor interactivo ↗</a>.</p></details>
 <details><summary>¿Es compatible la versión de fábrica 3.0.0-RM-Build?</summary><p>No. La compilación de RadioMaster 3.0.0-RM-Build es distinta de 3.0.0-rc1. Guarda una copia y actualiza primero a EdgeTX oficial compatible; para este caso recomendamos 2.12.6 para TX15. Comprueba los modelos y canales antes de volver a Cabina. <a href="compatibilidad.html">Ver la guía paso a paso</a>.</p></details>
 <details><summary>¿Tengo que buscar sensores en la emisora?</summary><p>Cabina detecta en segundo plano los datos que recibe del modelo enlazado. En la emisora no tienes que instalar scripts ni widgets. Los guiones indican que falta una lectura reciente. Un valor de cero sí puede ser una lectura.</p></details>
 <details><summary>¿Qué compruebo en Betaflight si faltan datos?</summary><p>Con el dron desarmado y sin hélices, comprueba que la controladora recibe el voltaje y que la telemetría está activada. Si usas un receptor ELRS por UART, revisa Serial RX y CRSF en la <a href="https://www.expresslrs.org/quick-start/receivers/configuring-fc/">guía de ExpressLRS</a>. Los satélites requieren un GPS conectado y configurado. El contador de vuelo espera la confirmación de armado de Betaflight.</p></details>

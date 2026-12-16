@@ -21,7 +21,23 @@ group('data-color',b=>{
 })
 for(const el of document.querySelectorAll('.steps details'))el.ontoggle=()=>{
  if(!el.open)return
- $('#example').href='Cabina-TX15.html?r=R16'+el.dataset.href
+ $('#example').href='Cabina-TX15.html?r=R17'+el.dataset.href
  $('#example img').src=el.dataset.img+'.png'
  $('#example img').alt=el.querySelector('summary').textContent
 }
+
+let girl=0,sky=0,lcd="tx",paused=matchMedia("(prefers-reduced-motion: reduce)").matches
+const film=$('#df-film')
+function showPilot(){
+ const id=sky*3+girl
+ $('#try-df').href='Cabina-TX15.html?r=R17&piloto='+id+'#dragonfly'
+ film.ariaLabel=Dragonfly.names[girl]+' en '+Dragonfly.worlds[sky]
+ $('#freeze').textContent=paused?'Reproducir':'Pausar'
+ $('#freeze').ariaLabel=$('#freeze').textContent+' animación'
+ Dragonfly.paint(film,id,lcd,!paused)
+}
+group('data-girl',b=>{girl=+b.dataset.girl;showPilot()})
+group('data-sky',b=>{sky=+b.dataset.sky;showPilot()})
+group('data-lcd',b=>{lcd=b.dataset.lcd;showPilot()})
+$('#freeze').onclick=()=>{paused=!paused;showPilot()}
+showPilot()
