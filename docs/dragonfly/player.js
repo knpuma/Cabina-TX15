@@ -197,12 +197,15 @@ async function paint(canvas,id,mode='menu',animate=true){
  const [img]=await Promise.all([plates[id]||prepare("dragonfly/skies"+id+".webp"),load(w),logo.decode()])
  plates[id]=img
  const ctx=canvas.getContext('2d')
- let start=null
+ const cycleMs=4800
+ let last=null
  function frame(now){
  if(!canvas.isConnected||runs.get(canvas)!==token)return
- if(start===null)start=now-token.elapsed
- token.elapsed=(now-start)%4800
- const phase=token.elapsed/4800*tau
+ // Match the gallery clock. Cap long gaps when a tab resumes.
+ if(last!==null)token.elapsed=(token.elapsed+Math.min(64,Math.max(0,now-last)))%cycleMs
+ last=now
+ // pilot() converts this fraction of one cycle to radians exactly once.
+ const phase=token.elapsed/cycleMs
  if(mode==='menu')drawCard(canvas,id,phase)
  else if(mode==='tx'||mode==='v')home(canvas,id,phase,mode==='v')
  else {
