@@ -22,8 +22,8 @@ group('data-color',b=>{
 })
 for(const el of document.querySelectorAll('.steps details'))el.ontoggle=()=>{
  if(!el.open)return
- $('#example').href='Cabina-TX15.html?r=097'+el.dataset.href
- $('#example img').src=el.dataset.img+'.png'
+ $('#example').href='Cabina-TX15.html?r=R20'+el.dataset.href
+ $('#example img').src=el.dataset.img+'.png?v=2'
  $('#example img').alt=el.querySelector('summary').textContent
 }
 
@@ -31,7 +31,7 @@ let girl=0,sky=0,lcd="tx",paused=matchMedia("(prefers-reduced-motion: reduce)").
 const film=$('#df-film')
 function showPilot(){
  const id=sky*3+girl
- $('#try-df').href='Cabina-TX15.html?r=097&piloto='+id+'#dragonfly'
+ $('#try-df').href='Cabina-TX15.html?r=R20&piloto='+id+'#dragonfly'
  film.ariaLabel=Dragonfly.names[girl]+' en '+Dragonfly.worlds[sky]
  $('#freeze').textContent=paused?'Reproducir':'Pausar'
  $('#freeze').ariaLabel=$('#freeze').textContent+' animación'
@@ -45,10 +45,10 @@ showPilot()
 
 // The visual order rotates separately from the accessible model selector.
 const catalog=[
- ['Beta R18','3,5″ · 480 × 320 · ELRS interno','TX15 Max','tx','tx15'],
- ['Beta R19','4,3″ · 480 × 272','V15 Ultra','v','v15'],
- ['Beta R17','5″ · 800 × 480','TX16S MK3','mk3','mk3'],
- ['Beta R17','5″ · 800 × 480','TX16S MK3 Max','max','max']
+ ['Beta R20','3,5″ · 480 × 320 · ELRS interno','TX15 Max','tx','tx15'],
+ ['Beta R20','4,3″ · 480 × 272','V15 Ultra','v','v15'],
+ ['Beta R20','5″ · 800 × 480','TX16S MK3','mk3','mk3'],
+ ['Beta R20','5″ · 800 × 480','TX16S MK3 Max','max','max']
 ]
 const guides=Array.from(document.querySelectorAll('[data-guide]'))
 const txStep=$('#entry').textContent
@@ -87,7 +87,7 @@ function pick(n){
  $('.spec .finish').hidden=picked!==0
  const aux=$('.spec .down')
  aux.firstChild.data=picked===0?'Probar visor ':'Cómo instalar '
- aux.href=picked===0?'Cabina-TX15.html?r=097':'#instalar'
+ aux.href=picked===0?'Cabina-TX15.html?r=R20':'#instalar'
  guide(picked)
 }
 guides.forEach((btn,i)=>btn.onclick=()=>pick(i))
