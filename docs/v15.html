@@ -1,17 +1,86 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cabina · V15 Ultra</title><style>body{margin:6vw auto;padding:0 6vw;max-width:680px;background:#1a1020;color:#fffbfd;font:18px/1.5 system-ui}h1,h2,b,li::marker{color:#ffb5ce}li{margin:1em 0}article{padding:1em;background:#381d30;border-radius:20px}a{color:#ffc1d9}img{display:block;width:100%;height:auto;margin:22px 0}</style>
-<h1>Cabina R18 · HelloRadioSky V15 Ultra</h1><article><b>Beta para pruebas de banco</b><br>Validada por software, sin prueba en una emisora física. Mantén el dron apagado. Una interrupción al escribir el firmware o el cargador puede impedir el arranque y requerir recuperación por DFU.</article><p><a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.6/Cabina-V15-Windows-x64-R18.zip">Windows x64 ↓</a>　·　<a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.6/Cabina-V15-Mac-R18.zip">Mac ↓</a>　·　<a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.6/v15.cabina">Solo R18 ↓</a></p><img src="v15-r17.png" width="968" height="552" alt="Inicio, Ajustes, Sistema e Instrumentos en la V15"><small>Capturas del simulador con datos de ejemplo.</small>
-<h2>R18 incluida en Windows y Mac</h2>
-<p>Cabina V15 0.9.6 incluye R18 para la pantalla de 480 × 272. Puedes empezar sin conexión a Internet.</p>
-<p>En Windows, extrae todo el ZIP y abre <b>Cabina → Cabina V15.exe</b>. En Mac, arrastra <b>Cabina V15.app</b> a Aplicaciones. Abre la app con la emisora desconectada.</p>
-<p>Si ya utilizabas la versión anterior y todavía ves R17, pulsa <b>Buscar actualizaciones</b> antes de conectar la radio.</p>
-<h2>Dragonfly FPV</h2><p>En Inicio de CerdosVoladores toca el rótulo superior izquierdo y pulsa <b>Dragonfly</b>. Elige el entorno y toca Vega, Kira o Alba. <a href="./?v=0.9.6#dragonfly">Prueba las 15 animaciones seleccionando V15 en la web</a>.</p><h2>Antes de empezar</h2>Solo para la placa EdgeTX v15. Cabina admite las 17 imágenes reconocidas de 2.12.5, 2.12.6 o 3.0.0-rc1 y una combinación adicional de 2.12.6 con cargador 2.12.2. Se conserva la versión base y se cambia el firmware. No uses el instalador de otra placa.
-<h2>¿Tu cargador indica 2.12.2?</h2>
-<p>Cabina comprueba la huella completa de la imagen. Solo admite la combinación identificada de 2.12.6 con el cargador 91ced152. Guarda la imagen leída y la oficial por separado. El paquete de destino incluye el cargador oficial 2.12.6. Si ves F08, expulsa la emisora y consulta al club.</p>
-<p>La copia conserva toda la calibración, incluida la entrada sin nombre que aparece en algunas V15. No edites radio.yml.</p>
-<h2>Instalación</h2><ol><li>Carga la batería. Enciende la emisora normalmente y conecta el cable USB de datos. Elige <b>USB Storage (SD)</b>. Cancela cualquier petición de formatear.</li>
-<li>Pulsa <b>Siguiente</b> para guardar y verificar la copia. Espera a que el ordenador confirme la expulsión de la unidad. <b>Desconecta el USB y apaga la V15.</b></li>
-<li>Con la V15 apagada y <b>sin cable USB</b>, mantén los dos trims horizontales hacia el centro <b>T4 → ← T1</b>. Sin soltarlos, enciende la emisora como de costumbre durante unos 2 segundos. Suelta los mandos al arrancar. <a style="color:#ffb5ce" href="https://www.bilibili.com/video/BV1ZuuJ6gELV/?t=10">Ver el vídeo de la V15 desde el segundo 10</a>.</li>
-<li>Cuando aparezca <b>Plug USB cable</b>, conecta el USB al ordenador. Verás <b>Copy firmware.uf2 to EDGETX_UF2 drive</b>. Cabina detectará la emisora automáticamente. Si ya ves este segundo mensaje, deja el USB conectado.</li>
-<li>Espera a que Cabina valide la placa, la copia y el firmware. Revisa la versión de destino antes de confirmar. Si se bloquea, guarda el diagnóstico y expulsa. Nunca copies un archivo a mano para saltar el aviso.</li>
-<li>Espera a <b>Writing complete</b> y la barra verde. Confírmalo en Cabina. Retira el cable solo cuando veas <b>Terminado</b>. Si la escritura se interrumpe, mantén la alimentación y consulta el diagnóstico.</li></ol>
-<h2>Tras reiniciar</h2>Comprueba el modelo, la calibración, los canales y los avisos con el receptor apagado. La vista clásica cambia la interfaz durante la sesión. Para recuperar el firmware anterior conserva la copia original.</html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cómo conectar la V15 Ultra al instalador unificado de Cabina, hacer la copia y entrar en el modo de instalación sin USB.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f5f2e9">
+<title>HelloRadioSky V15 Ultra · Guía R19 · Cabina</title>
+<link rel="icon" href="club.png">
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="cabina.css?v=fan3">
+<link rel="stylesheet" href="guias.css?v=097">
+<script defer src="flight.js?v=097"></script>
+</head>
+<body class="guide">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<!-- Aislar la tinta rosa del emblema y conservar el blanco de las gafas. -->
+<filter id="club-ink" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="-4.3 4.3 0 0 1.08
+                                     -4.3 4.3 0 0 1.08
+                                     -4.3 4.3 0 0 1.08
+                                      1.2 0   0 0 0"/>
+</filter>
+</defs>
+</svg>
+<nav class="bar wrap" aria-label="Principal">
+<a class="brand" href="./"><span class="seal"><img src="club.png" width="54" height="54" alt=""></span>
+<span>CerdosVoladores</span></a>
+<div class="links"><a href="./">Catálogo</a><a href="compatibilidad.html">Compatibilidad</a><a href="Cabina-TX15.html#instrumentos">Visor ↗</a></div>
+<a class="nav-download" href="#descargas">Descargas <span aria-hidden="true">↓</span></a>
+</nav>
+<main>
+<header class="introduction hero-v15 wrap">
+<div><div class="cut">HelloRadioSky　 /　 R19</div>
+<h1>V15 Ultra<span>.</span></h1>
+<p class="lead">Después de verificar la copia y expulsar la unidad, desconecta el USB. La V15 debe entrar en el modo de instalación sin el cable.</p>
+<div class="jump"><a href="#pasos">Instalación paso a paso ↓</a><a href="#cargador">Comprobar el cargador</a></div>
+</div>
+<figure class="screen"><div data-flight="v15"></div><figcaption>480 × 272　/　Datos simulados</figcaption></figure>
+</header>
+<section class="dark" id="descargas" aria-labelledby="download-title">
+<div class="kit wrap">
+<div><small>Cabina 0.9.7　 /　 Beta 1</small><h2 id="download-title">Un instalador para las cuatro emisoras.</h2>
+<p>Elige tu ordenador. El ZIP incluye las tres revisiones y todos los gráficos. Cabina detecta la familia al conectar la emisora por USB.</p></div>
+<div>
+<div class="downloads-line"><a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.1/Cabina-Windows-x64-0.9.7.zip">Windows x64 <span aria-hidden="true">↓</span></a><a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.1/Cabina-Mac-0.9.7.zip">Mac <span aria-hidden="true">↓</span></a></div>
+<p class="note">Descomprime todo el ZIP. En Windows abre <b>Cabina.exe</b>. En macOS 14 o posterior, Intel o Apple Silicon, abre <b>Cabina.app</b>. La app de Mac tiene firma local y carece de notarización de Apple.</p>
+<p class="note"><a href="https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.1/SHA256SUMS.txt">Huellas SHA-256</a>　·　<a href="https://github.com/knpuma/Cabina-TX15/releases/tag/v0.9.7-beta.1">Notas de la versión ↗</a></p>
+</div></div></section>
+<section class="wrap explain" id="cargador"><div>
+<small>01　 /　 Compatibilidad</small><h2>Comprueba tu V15.</h2>
+<p>Cabina debe identificar la placa <b>v15</b>. La R19 admite tres bases de EdgeTX y 14 variantes de CloudBuild entre <b>2.12.5</b>, <b>2.12.6</b> y <b>3.0.0-rc1</b>.</p>
+<p>Se conserva la versión base y se escriben el programa y el cargador. Una interrupción podría requerir recuperación por DFU.</p></div>
+<div>
+<h3>¿El cargador indica 2.12.2?</h3>
+<p>Hay una combinación adicional admitida. Cabina comprueba la imagen completa de EdgeTX <b>2.12.6</b> con el cargador <b>2.12.2</b> identificado por <code>91ced152</code>. Solo en esa combinación el instalador sustituye el cargador anterior por el oficial 2.12.6.</p>
+<p>Conserva por separado la imagen leída y la oficial. Si aparece <b>F08</b> antes de instalar, guarda el diagnóstico, expulsa la emisora y consulta al club. No copies el firmware a mano.</p>
+</div></section>
+<section class="wrap spread" id="pasos"><div>
+<small>02　 /　 Guía de instalación</small>
+<h2>Cuándo conectar el USB.</h2>
+<p>Empieza con la batería de la emisora cargada y el cable desconectado. Abre Cabina y conecta únicamente la V15.</p>
+<div class="jump"><a href="https://www.bilibili.com/video/BV1ZuuJ6gELV/?t=10">Ver el acceso en vídeo desde el segundo 10 ↗</a></div></div>
+<ol class="manual-list">
+<li><h3>Conecta la V15 encendida</h3><p>Enciende la emisora normalmente y conecta el cable de datos. Elige <b>USB Storage (SD)</b>. Cancela cualquier petición de formatear. Comprueba que Cabina indica V15.</p></li>
+<li><h3>Guarda la copia y desconecta</h3><p>Pulsa <b>Siguiente</b> y espera la verificación de la copia. Cuando el ordenador confirme la expulsión de la unidad, <b>desconecta el USB y apaga la emisora</b>. La copia conserva la calibración, incluida la entrada sin nombre de algunas V15. No edites <code>radio.yml</code>.</p></li>
+<li><h3>Entra en el cargador sin cable</h3>
+<p>Con la V15 apagada y <b>sin USB</b>, mantén los dos trims horizontales hacia el centro. Sin soltarlos, enciende la emisora y sigue la duración indicada en la app. Suelta los controles al arrancar.</p>
+<div class="keys" aria-label="T4 y T1 al centro junto con el encendido"><b>T4 →</b><b>← T1</b> + <b>Encendido</b></div></li>
+<li><h3>Vuelve a conectar el USB</h3><p>Cuando aparezca <b>Plug USB cable</b>, conecta el cable al ordenador. Verás <b>Copy firmware.uf2 to EDGETX_UF2 drive</b>. Si ya ves este segundo mensaje, deja el USB conectado.</p></li>
+<li><h3>Comprueba la versión</h3><p>Espera a que Cabina verifique la placa, la copia y el firmware. Comprueba que indica <b>V15 · R19</b> y tu versión base antes de confirmar la instalación. Si se bloquea, guarda el diagnóstico y expulsa desde Cabina.</p></li>
+<li><h3>Espera a «Terminado»</h3><p>Cuando veas <b>Writing complete</b> y la barra verde completa en la radio, confírmalo en Cabina. Retira el cable solo cuando la aplicación indique <b>Terminado</b>. Si la escritura se interrumpe, mantén la alimentación y consulta el diagnóstico.</p></li>
+</ol></section>
+<section class="wrap explain"><div><small>03　 /　 Al reiniciar</small><h2>Revisa tu modelo.</h2>
+<p>Con el receptor apagado, comprueba los avisos, el modelo, la calibración y los canales. La vista clásica cambia la interfaz durante la sesión. Conserva la copia original para una posible restauración.</p></div>
+<div><h3>Carátulas Dragonfly FPV</h3><p>En Inicio de CerdosVoladores, toca el rótulo superior izquierdo y pulsa <b>Dragonfly</b>. Elige un entorno y después a Vega, Kira o Alba.</p>
+<div class="jump"><a href="./#dragonfly">Ver las 15 animaciones →</a></div></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="./"><span class="seal"><img src="club.png" width="54" height="54" alt=""></span>
+<span>CerdosVoladores</span></a>
+<a href="./">Catálogo</a><a href="compatibilidad.html">Compatibilidad</a><a href="v15.html">Guía V15</a><a href="https://github.com/knpuma/Cabina-TX15/releases/tag/v0.9.7-beta.1">GitHub ↗</a></footer>
+</body>
+</html>

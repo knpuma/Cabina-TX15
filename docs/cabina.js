@@ -12,16 +12,17 @@ group('data-metal',b=>{
  $('.tx .shell img').src='tx15-max-'+id+'.jpg'
  $('.tx .shell img').alt='RadioMaster TX15 Max '+b.ariaLabel
  $('.finish span').textContent=b.ariaLabel
+ if(!picked)guide(0)
  try{localStorage.setItem('tx15.viewer.finish',id)}catch{}
 })
 group('data-color',b=>{
- $('#face').src=$('.lcd').src='cv'+b.dataset.color+'.png'
- $('#face').alt='Carátula '+b.textContent
+ $('#face').dataset.theme=$('.lcd').dataset.theme=b.dataset.color
+ $('#face').parentElement.ariaLabel='Carátula '+b.textContent
  document.documentElement.style.setProperty('--led',b.style.getPropertyValue('--hue'))
 })
 for(const el of document.querySelectorAll('.steps details'))el.ontoggle=()=>{
  if(!el.open)return
- $('#example').href='Cabina-TX15.html?r=R17b'+el.dataset.href
+ $('#example').href='Cabina-TX15.html?r=097'+el.dataset.href
  $('#example img').src=el.dataset.img+'.png'
  $('#example img').alt=el.querySelector('summary').textContent
 }
@@ -30,7 +31,7 @@ let girl=0,sky=0,lcd="tx",paused=matchMedia("(prefers-reduced-motion: reduce)").
 const film=$('#df-film')
 function showPilot(){
  const id=sky*3+girl
- $('#try-df').href='Cabina-TX15.html?r=R17b&piloto='+id+'#dragonfly'
+ $('#try-df').href='Cabina-TX15.html?r=097&piloto='+id+'#dragonfly'
  film.ariaLabel=Dragonfly.names[girl]+' en '+Dragonfly.worlds[sky]
  $('#freeze').textContent=paused?'Reproducir':'Pausar'
  $('#freeze').ariaLabel=$('#freeze').textContent+' animación'
@@ -38,34 +39,71 @@ function showPilot(){
 }
 group('data-girl',b=>{girl=+b.dataset.girl;showPilot()})
 group('data-sky',b=>{sky=+b.dataset.sky;showPilot()})
-group('data-lcd',b=>{lcd=b.dataset.lcd;showPilot()})
+$('#lcd').onchange=()=>pick($('#lcd').selectedIndex)
 $('#freeze').onclick=()=>{paused=!paused;showPilot()}
 showPilot()
 
 // The visual order rotates separately from the accessible model selector.
 const catalog=[
- ['Beta R17','3,5″ · 480 × 320 · ELRS interno','Descargar TX15','#tx15','Probar visor','Cabina-TX15.html?r=R17b'],
- ['Beta R18','4,3″ · 480 × 272','Descargar V15','#v15','Guía V15','v15.html'],
- ['En desarrollo','5″ · 800 × 480 · Sin prueba física','Ver estado','#mk3'],
- ['En desarrollo','5″ · 800 × 480 · Sin prueba física','Ver estado','#mk3']
+ ['Beta R18','3,5″ · 480 × 320 · ELRS interno','TX15 Max','tx','tx15'],
+ ['Beta R19','4,3″ · 480 × 272','V15 Ultra','v','v15'],
+ ['Beta R17','5″ · 800 × 480','TX16S MK3','mk3','mk3'],
+ ['Beta R17','5″ · 800 × 480','TX16S MK3 Max','max','max']
 ]
+const guides=Array.from(document.querySelectorAll('[data-guide]'))
+const txStep=$('#entry').textContent
+const previews=Array.from(document.querySelectorAll('.fan [data-radio]'))
+function guide(i){
+ const [revision,spec,model,mode]=catalog[i]
+ guides.forEach((g,n)=>g.setAttribute('aria-pressed',String(n===i)))
+ $('#device-name').textContent=model
+ $('#rev').textContent=revision+' · '+spec.split(' · ')[1]
+ $('#device-link').href=i===1?'v15.html':'compatibilidad.html'
+ $('#device-link').textContent=i===1?'Guía completa de la V15 →':'Versiones compatibles →'
+ $('#chord').textContent=i===0?'Mantén el USB conectado':'Desconecta el USB tras la expulsión'
+ $('#entry').textContent=i===0?txStep:'Apaga la '+model+' sin el cable. Mantén '+(i===1?'T4 y T1':'los dos trims horizontales')+' hacia el centro y pulsa el encendido habitual el tiempo que indica la aplicación. Suelta los botones al arrancar. Conecta el USB cuando aparezca «Plug USB cable».'
+ const art=previews[i].cloneNode(true)
+ art.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'))
+ art.querySelectorAll('defs').forEach(n=>n.remove())
+ art.removeAttribute('data-radio')
+ art.removeAttribute('data-place')
+ const screen=art.querySelector('canvas'),source=previews[i].querySelector('canvas')
+ if(screen&&source)screen.getContext('2d').drawImage(source,0,0)
+ $('#device-art').replaceChildren(art)
+ lcd=mode
+ $('#lcd').selectedIndex=i
+ $('.df-frame').style.aspectRatio=['480 / 320','480 / 272','800 / 480','800 / 480'][i]
+ showPilot()
+}
 let picked=0
 const choices=Array.from(document.querySelectorAll('[data-choice]'))
 function pick(n){
  picked=(n+catalog.length)%catalog.length
- const [version,spec,name,url,guide,guideUrl]=catalog[picked]
+ const [version,spec]=catalog[picked]
  choices.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===picked)))
  for(const el of document.querySelectorAll('[data-radio]'))el.dataset.place=(+el.dataset.radio-picked+catalog.length)%catalog.length
  $('.status b').textContent=version
  $('.status span').textContent=spec
  $('.spec .finish').hidden=picked!==0
- const cta=$('.spec .solid'),aux=$('.spec .down')
- cta.firstChild.data=name+' '
- cta.href=url
- aux.hidden=!guide
- if(guide){aux.firstChild.data=guide+' ';aux.href=guideUrl}
+ const aux=$('.spec .down')
+ aux.firstChild.data=picked===0?'Probar visor ':'Cómo instalar '
+ aux.href=picked===0?'Cabina-TX15.html?r=097':'#instalar'
+ guide(picked)
 }
-$('.spec .solid').addEventListener('click',()=>{if(picked>1)$('#mk3').open=true})
+guides.forEach((btn,i)=>btn.onclick=()=>pick(i))
+function fromLink(){
+ const id=location.hash.slice(1)
+ const index=catalog.findIndex(item=>item[4]===id)
+ if(index!==-1)pick(index)
+}
+pick(0)
+fromLink()
+window.addEventListener('hashchange',fromLink)
+window.addEventListener('load',()=>guide(picked))
+setInterval(()=>{
+ const dst=$('#device-art canvas'),src=previews[picked].querySelector('canvas')
+ if(!document.hidden&&dst&&src)dst.getContext('2d').drawImage(src,0,0)
+},1000)
 choices.forEach((b,i)=>{
  b.onclick=()=>pick(i)
  b.onkeydown=e=>{
@@ -92,11 +130,12 @@ fan.addEventListener('pointerup',e=>{
   else if(part)pick(+part.dataset.radio)
  }
 })
-for(const picture of document.querySelectorAll('.shell img')){
+for(const picture of document.querySelectorAll('.fan .shell img')){
  const vector=picture.parentElement.querySelector('.outline')
  const update=()=>{
    picture.hidden=picture.complete&&!picture.naturalWidth
    vector.toggleAttribute('hidden',picture.complete&&picture.naturalWidth>0)
+   if(previews[picked].contains(picture))guide(picked)
  }
  picture.addEventListener('load',update)
  picture.addEventListener('error',update)
