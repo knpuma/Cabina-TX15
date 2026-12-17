@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-2FTDg8io37yvATfrfmrEWZA6OX9Q08ogSwZavZ7znpo=' 'sha256-uqqj6qfE3pZa4xuqsNUhfoufytCYQEO+OxOTo8XHCRQ='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; media-src blob: data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="club.png"><title>Cabina R17 · TX15 · Emisora virtual</title>
+<!doctype html><html lang="es"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ylS0sWiZGyA8LEiEKJG6mm34pp6SUj0zrgctjHT01Q0=' 'sha256-uqqj6qfE3pZa4xuqsNUhfoufytCYQEO+OxOTo8XHCRQ='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; media-src blob: data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="club.png"><title>Cabina R17 · TX15 · Emisora virtual</title>
 <style>.farewell{position:absolute;inset:0;z-index:110;overflow:hidden;background:#100e1a;isolation:isolate}
 .farewell>canvas,.farewell-sky{position:absolute;inset:0;width:100%;height:100%}
 .farewell-sky{isolation:isolate}
@@ -3528,7 +3528,7 @@ function instrumentos({grid,main,panel,frame,guide,openCabina,powered,onActive})
  const names=['Panel','Batería','Radar GPS','Horizonte','Búsqueda','Resumen','Navegación','Localizador QR']
  const colors=['#c2ff84','#6cdaff','#b59aff','#ffd06a','#55e8d8','#a7bfff']
  const tones=['Multicolor','Lima','Cian','Violeta','Blanco','Noche']
- const scenarios=['En vuelo','En tierra','Sin fijación GPS','Sin datos','Enlace perdido','GPS relativo','GPS intermitente','Actitud intermitente','Vuelo de 5 min']
+ const scenarios=['En vuelo','En tierra','Sin fijación GPS','Sin datos','Enlace perdido','GPS relativo','GPS intermitente','Actitud intermitente','Vuelo de 5 min','Horizonte a 1 Hz']
  const options=a=>a.map((s,i)=>`<option value="${i}">${s}</option>`).join('')
  const bar=document.createElement('nav')
  bar.id='i-controls'
@@ -3607,12 +3607,21 @@ function instrumentos({grid,main,panel,frame,guide,openCabina,powered,onActive})
      const a=sample(t)
      if(scene===5){a.dist=null;a.angle=null}
      if(missingGPS(t))Object.assign(a,{dist:null,angle:null,lat:null,lon:null,speed:null,alt:null,sats:0})
-     if(scene===7){
-       // A frame every 900 ms, then a longer interruption every 5.4 seconds.
-       const stamp=Math.floor(t/5.4)*5.4+Math.min(3,Math.floor(t%5.4/.9))*.9
-       const age=t-stamp,last=sample(stamp)
+     if(scene===7||scene===9){
+       // Simulate the same rendering delay as the firmware. Raw figures
+       // update on arrival and expire independently of the drawing.
+       const sparse=scene===7, period=sparse?.9:1
+       const cycle=sparse?Math.floor(t/5.4)*5.4:0
+       const frame=Math.min(sparse?3:Infinity,Math.floor((t-cycle)/period))
+       const stamp=cycle+frame*period, age=t-stamp, last=sample(stamp)
        a.roll=age<1.5?last.roll:null;a.pitch=age<1.5?last.pitch:null
-       a.delayed=age>=.5&&age<1.5
+       a.delayed=age>=1.2&&age<1.5
+       a.slow=frame>0||cycle>0
+       if(frame>0&&age<.9){
+         const prev=sample(stamp-period),u=age/.9,k=u+.75*u*(1-u)
+         a.bank=prev.roll+(last.roll-prev.roll)*k
+         a.tilt=prev.pitch+(last.pitch-prev.pitch)*k
+       }
      }
      return a
    }
@@ -3718,18 +3727,18 @@ function instrumentos({grid,main,panel,frame,guide,openCabina,powered,onActive})
    })
  }
  function horizon(a){
-   const ok=a.roll!=null
+   const bank=a.bank??a.roll,tilt=a.tilt??a.pitch,ok=a.roll!=null
    const ticks=arr(13,i=>{
      const n=(6-i)*5,w=n%10?20:38
-     if(Math.abs(n-a.pitch)>22)return ''
+     if(Math.abs(n-tilt)>22)return ''
      return n?line(`M${-w} ${-n*3.1}h${w*2}`,'#ffffffba',1.4)+(n%10?'':txt(w+6,4-n*3.1,Math.abs(n),11,W,600)):''
    })
-   let out=ok?group(`translate(240 181) rotate(${-a.roll}) translate(0 ${a.pitch*3.1})`,rect(-400,-350,800,351,'url(#sky)',0)+rect(-400,0,800,350,'url(#ground)',0)+line('M-400 0H400',W,2)+ticks):rect(0,48,480,266,B,0)
-   out+=move(240,181,arr(13,i=>group(`rotate(${(i-6)*10})`,line(`M0 -116v${i%3?7:13}`,W,2)))+(ok?group(`rotate(${-a.roll})`,line('M0 -103l-6 10h12Z','none',0,Y)):''))
+   let out=ok?group(`translate(240 181) rotate(${-bank}) translate(0 ${tilt*3.1})`,rect(-400,-350,800,351,'url(#sky)',0)+rect(-400,0,800,350,'url(#ground)',0)+line('M-400 0H400',W,2)+ticks):rect(0,48,480,266,B,0)
+   out+=move(240,181,arr(13,i=>group(`rotate(${(i-6)*10})`,line(`M0 -116v${i%3?7:13}`,W,2)))+(ok?group(`rotate(${-bank})`,line('M0 -103l-6 10h12Z','none',0,Y)):''))
    if(ok){
      const ret='M-76 0h44l8 9 M76 0H32l-8 9'
      out+=move(240,181,line(ret,'#172414',6)+line(ret,'#deff7a',3.5)+circle(0,0,5,'#deff7a','#142923',2))
-     if(a.delayed)out+=cap(165,97,150,26,'Última lectura',Y,'#111923',15)
+     if(a.delayed||a.slow)out+=cap(165,97,150,26,a.delayed?'Última lectura':'Datos lentos',Y,'#111923',15)
    }else out+=txt(240,189,scene===4?'Enlace perdido':scene===7?'Sin inclinación':'Sin telemetría',20,M,650,'middle')
    out+=arr(4,i=>move(i%2?354:19,i<2?60:242,rect(0,0,107,59,'#050d19e8',11)+txt(10,20,['ALABEO','CABECEO','VELOCIDAD','ALTITUD'][i],12,accent(0),700)+val(10,47,[a.roll,a.pitch,a.speed,a.alt][i],['°','°','km/h','m'][i],24)))
    out+=cap(175,267,130,30,a.armed==null?'SIN ENLACE':a.armed?'ARMADO':'DESARMADO',a.armed==null?M:a.armed?R:G,'#050d19ea',14)
@@ -3856,7 +3865,7 @@ function instrumentos({grid,main,panel,frame,guide,openCabina,powered,onActive})
      const current=data()
      lastFix=current.lat!=null?current:lastFix;loss=0
    }else{
-     t=n===8?300:n===6?81:n===7?0:n===0||n===5?87:0;lastFix=null;reset()
+     t=n===8?300:n===6?81:n===7||n===9?0:n===0||n===5?87:0;lastFix=null;reset()
    }
    if(n!==4)relativeFix=n===5
    scene=n
@@ -3921,7 +3930,7 @@ function instrumentos({grid,main,panel,frame,guide,openCabina,powered,onActive})
    changeScene(value)
    if(value===4&&page!==1&&page!==2&&page!==6&&page!==3)show(page>=5?7:4)
    else if(value===5||value===6)show(page===6?6:2)
-   else if(value===7)show(3)
+   else if(value===7||value===9)show(3)
    else if(value===8)show(1)
    else if(page===4||page===7)show(page===4?2:6)
    else display()
