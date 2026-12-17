@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-UtvXaynqvS6bTZMunsX8lqx4ykbw+v3SU1m//P57u4o=' 'sha256-9Yyd5dG3K0cj/yWnfTAnPOfHQfOR5esSrdxySEes4KY='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; media-src blob: data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="club.png"><title>Cabina R20 beta · TX15 · Emisora virtual</title>
+<!doctype html><html lang="es"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZTAkanFaSLaQb1ZRa0SErYRcR4x0e2LmZGSO//zaboU=' 'sha256-9Yyd5dG3K0cj/yWnfTAnPOfHQfOR5esSrdxySEes4KY='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; media-src blob: data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="club.png"><title>Cabina R20 beta · TX15 · Emisora virtual</title>
 <style>.farewell{position:absolute;inset:0;z-index:110;overflow:hidden;background:#100e1a;isolation:isolate}
 .farewell>canvas,.farewell-sky{position:absolute;inset:0;width:100%;height:100%}
 .farewell-sky{isolation:isolate}
@@ -1349,7 +1349,7 @@ function editorPage(i,s){
   case 'QM_RADIO_HARDWARE':
    return block(bool('Invertir rueda de selección','reverse')+option('Control','monitor',inputs)+readout('Valor actual',m.readings[r.monitor]+'%')+jump('travel','Monitor de recorrido','move-horizontal'))
   case 'QM_RADIO_VERSION':
-   return block('<div class="field ui-credit">'+fieldGlyph('cerdo')+'<span>Créditos de la interfaz</span><b>Roberto Muñoz <em>KnPuma</em></b></div>'+readout('RadioMaster TX15','EdgeTX '+(benchVersion||'3.0.0-rc1'))+readout('Interfaz',designs[i][0])+jump('QM_TOOLS_DEBUG','Diagnóstico','scan'))
+   return block('<div class="field ui-credit">'+fieldGlyph('cerdo')+'<span>Cabina R20 · Créditos</span><b>Roberto Muñoz <em>KnPuma</em></b></div>'+readout('RadioMaster TX15','EdgeTX '+(benchVersion||'3.0.0-rc1'))+readout('Interfaz',designs[i][0])+jump('QM_TOOLS_DEBUG','Diagnóstico','scan'))
   case 'QM_UI_SETUP':
    return block(bool('Reloj','showTime')+bool('Señal','showPower')+bool('Batería de la emisora','showTx')+jump('styles','Cambiar diseño','layers'))
   case 'QM_UI_ADD_PG':

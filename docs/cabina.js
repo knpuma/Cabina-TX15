@@ -22,7 +22,7 @@ group('data-color',b=>{
 })
 for(const el of document.querySelectorAll('.steps details'))el.ontoggle=()=>{
  if(!el.open)return
- $('#example').href='Cabina-TX15.html?r=R20'+el.dataset.href
+ $('#example').href='Cabina-TX15.html?r=R20b3'+el.dataset.href
  $('#example img').src=el.dataset.img+'.png?v=2'
  $('#example img').alt=el.querySelector('summary').textContent
 }
@@ -31,7 +31,7 @@ let girl=0,sky=0,lcd="tx",paused=matchMedia("(prefers-reduced-motion: reduce)").
 const film=$('#df-film')
 function showPilot(){
  const id=sky*3+girl
- $('#try-df').href='Cabina-TX15.html?r=R20&piloto='+id+'#dragonfly'
+ $('#try-df').href='Cabina-TX15.html?r=R20b3&piloto='+id+'#dragonfly'
  film.ariaLabel=Dragonfly.names[girl]+' en '+Dragonfly.worlds[sky]
  $('#freeze').textContent=paused?'Reproducir':'Pausar'
  $('#freeze').ariaLabel=$('#freeze').textContent+' animación'
@@ -87,7 +87,7 @@ function pick(n){
  $('.spec .finish').hidden=picked!==0
  const aux=$('.spec .down')
  aux.firstChild.data=picked===0?'Probar visor ':'Cómo instalar '
- aux.href=picked===0?'Cabina-TX15.html?r=R20':'#instalar'
+ aux.href=picked===0?'Cabina-TX15.html?r=R20b3':'#instalar'
  guide(picked)
 }
 guides.forEach((btn,i)=>btn.onclick=()=>pick(i))
