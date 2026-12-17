@@ -1,15 +1,17 @@
 # Cabina · CerdosVoladores
 
-[Web y guía de instalación](https://knpuma.github.io/Cabina-TX15/) · [Compatibilidad](https://knpuma.github.io/Cabina-TX15/compatibilidad.html) · [Visor interactivo TX15](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b3#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b3#instrumentos)
+[Web y guía de instalación](https://knpuma.github.io/Cabina-TX15/) · [Compatibilidad](https://knpuma.github.io/Cabina-TX15/compatibilidad.html) · [Visor interactivo TX15](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b4#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b4#instrumentos)
 
-## Descarga unificada · 0.9.7 beta 3
+## Descarga unificada · 0.9.7 beta 4
+
+Esta entrega recupera las animaciones de las 70 carátulas, corrige el indicador de voltaje y mejora los reintentos de expulsión USB.
 
 Elige tu sistema operativo. Cabina detecta por USB la familia de emisora e incluye la R20 y las carátulas. Si usabas la aplicación específica de una emisora, descarga el instalador unificado una vez.
 
-- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.3/Cabina-Windows-x64-0.9.7.zip) · Extrae todo el ZIP y abre **Cabina.exe**.
-- [Mac · macOS 14 o posterior, Intel y Apple Silicon](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.3/Cabina-Mac-0.9.7.zip) · Descomprime y arrastra **Cabina.app** a Aplicaciones. La aplicación lleva firma local y carece de notarización de Apple.
+- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.4/Cabina-Windows-x64-0.9.7.zip) · Extrae todo el ZIP y abre **Cabina.exe**.
+- [Mac · macOS 14 o posterior, Intel y Apple Silicon](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.4/Cabina-Mac-0.9.7.zip) · Descomprime y arrastra **Cabina.app** a Aplicaciones. La aplicación lleva firma local y carece de notarización de Apple.
 
-[Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.3/SHA256SUMS.txt) · [Notas de la versión](https://github.com/knpuma/Cabina-TX15/releases/tag/v0.9.7-beta.3)
+[Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.4/SHA256SUMS.txt) · [Notas de la versión](https://github.com/knpuma/Cabina-TX15/releases/tag/v0.9.7-beta.4)
 
 | Emisora | Revisión incluida | Bases EdgeTX | Variantes verificadas por software |
 | --- | --- | --- | --- |
@@ -23,17 +25,17 @@ En la emisora, **Ajustes → Versión** muestra **Cabina R20**, la versión de E
 
 ## Visor TX15
 
-El visor y la web muestran un vuelo simulado por defecto. En la emisora se utiliza la telemetría recibida. Prueba el [horizonte en vuelo](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b3#horizonte) o abre los [widgets de vuelo](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b3#widgets).
+El visor y la web muestran un vuelo simulado por defecto. En la emisora se utiliza la telemetría recibida. Prueba el [horizonte en vuelo](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b4#horizonte) o abre los [widgets de vuelo](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b4#widgets).
 
 ## Dragonfly FPV · 15 nuevas combinaciones
 
-[Elige piloto, entorno y pantalla](https://knpuma.github.io/Cabina-TX15/?v=0.9.7#dragonfly) · [Abrir Dragonfly en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b3#dragonfly)
+[Elige piloto, entorno y pantalla](https://knpuma.github.io/Cabina-TX15/?v=0.9.7#dragonfly) · [Abrir Dragonfly en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b4#dragonfly)
 
 Toca el rótulo de Inicio en CerdosVoladores y pulsa **Dragonfly**. Selecciona un color y toca **Vega**, **Kira** o **Alba**. **Mis carátulas** recupera el catálogo anterior.
 
 ## Las 70 carátulas
 
-En **CerdosVoladores**, toca el rótulo de Inicio o abre **Ajustes → Carátulas**. Elige un color, selecciona un piloto y pulsa **Aplicar**. Cada uno de los cinco entornos incluye una carátula principal y diez pilotos del club y tres de Dragonfly. [Prueba las animaciones en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b3#caratulas).
+En **CerdosVoladores**, toca el rótulo de Inicio o abre **Ajustes → Carátulas**. Elige un color, selecciona un piloto y pulsa **Aplicar**. Cada uno de los cinco entornos incluye una carátula principal y diez pilotos del club y tres de Dragonfly. [Prueba las animaciones en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R20b4#caratulas).
 
 Los pilotos mueven las extremidades y los accesorios por separado. Prueba la bufanda de **Cumbre** en **Glaciar**. Si la radio acumula retrasos de dibujo, usa la imagen fija durante esa sesión.
 
@@ -41,4 +43,4 @@ Los pilotos mueven las extremidades y los accesorios por separado. Prueba la buf
 
 El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx), bajo GPLv2. Los kits incluyen los árboles originales, los cambios y las instrucciones de reconstrucción.
 
-[TX15 R20](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.3/Cabina-TX15-Fuentes-R20.zip) · [V15 R20](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.3/Cabina-V15-Fuentes-R20.zip) · [TX16S MK3 y MK3 Max R20](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.3/Cabina-TX16SMK3-Fuentes-R20.zip) · [Aplicaciones Windows y Mac](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.3/Cabina-Apps-Fuentes-0.9.7.zip)
+[TX15 R20](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.4/Cabina-TX15-Fuentes-R20.zip) · [V15 R20](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.4/Cabina-V15-Fuentes-R20.zip) · [TX16S MK3 y MK3 Max R20](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.4/Cabina-TX16SMK3-Fuentes-R20.zip) · [Aplicaciones Windows y Mac](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.7-beta.4/Cabina-Apps-Fuentes-0.9.7.zip)
