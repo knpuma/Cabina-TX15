@@ -185,3 +185,7 @@ h1{margin:26px 0 22px -1.5%;width:102%}h1 svg{display:block;width:100%}p{margin:
  .screen-picker select{font-size:13px;padding:9px 10px}
 }
 @media(max-width:375px){.device-tabs button{font-size:15px}.release .platforms svg{display:none}}
+#example>svg,#example.show-horizon img{display:none}
+#example.show-horizon>svg{display:block;width:100%;height:auto;max-height:450px;aspect-ratio:3/2;border-radius:16px;background:#050a12;font-family:Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:normal}
+#flight-pause{min-height:44px;margin-left:12px;padding:0 6px;font-size:.88em;font-weight:600}
+#flight-pause:hover{text-decoration:underline}
