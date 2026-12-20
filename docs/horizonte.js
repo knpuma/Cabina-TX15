@@ -14,9 +14,9 @@
   const marks = Array.from({length:13},(_,i) => {
     const n=(6-i)*5, w=n%10?20:38
     if(!n)return ''
-    return `<g transform="translate(0 ${-n*3.1})" data-level="${n}">
+    return `<g transform="translate(0 ${-n*3})" data-level="${n}">
       <path d="M${-w} 0H${w}" stroke="#ffffffba" stroke-width="1.4"/>
-      ${n%10?'':`<text x="${w+6}" y="4" font-size="11" font-weight="600">${Math.abs(n)}</text>`}
+      ${n%10?'':`<text x="${w+6}" y="4" font-size="11" font-weight="600">${n}</text>`}
     </g>`
   }).join('')
   const cards = ['ALABEO','CABECEO','VELOCIDAD','ALTITUD'].map((title,i) =>
@@ -66,7 +66,8 @@
   const fields=[...svg.querySelectorAll('[data-value]'),svg.querySelector('[data-elapsed]')]
   const pad=x=>String(x).padStart(2,'0')
   const nearest=x=>Math.sign(x)*Math.round(Math.abs(x))
-  const roll=t=>nearest(24*Math.sin(t*.73)), pitch=t=>nearest(11*Math.cos(t*.62))
+  const roll=t=>nearest(24*Math.sin(t*.73)), rawPitch=t=>nearest(-11*Math.cos(t*.62))
+  const pitch=t=>-rawPitch(t)
   function draw(ms){
     // Igual que «En vuelo» del visor. Las cifras indican la última muestra de 100 ms.
     const t=ms/1000, stamp=Math.floor(ms/100)/10, u=(ms%100)/100
@@ -79,7 +80,7 @@
       const value=String(values[i])
       if(node.textContent!==value)node.textContent=value
     })
-    plane.setAttribute('transform',`rotate(${-bank}) translate(0 ${tilt*3.1})`)
+    plane.setAttribute('transform',`rotate(${-bank}) translate(0 ${tilt*3})`)
     pointer.setAttribute('transform',`rotate(${-bank})`)
     for(const tick of ticks){
       const hide=Math.abs(+tick.dataset.level-tilt)>22
