@@ -19,7 +19,7 @@
 .guide .lead{max-width:63ch;font-size:clamp(18px,1.66vw,25px);line-height:1.35;letter-spacing:-.035em}
 .proof{margin:30px 0 0;border-left:5px solid var(--hot);padding-left:16px;line-height:1.45}
 .proof b{color:var(--accent)}
-.models{margin:42px auto 60px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.models{margin:42px auto 60px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .models article{border-top:1px solid;display:flex;flex-direction:column;min-width:0}
 .serial,.guide .meta,.caption{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
 .serial{margin:17px 0}

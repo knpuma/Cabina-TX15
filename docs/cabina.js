@@ -47,8 +47,9 @@ showPilot()
 const catalog=[
  ['Firmware R23','3,5″ · 480 × 320 · ELRS interno','TX15 Max','tx','tx15'],
  ['Firmware R23','4,3″ · 480 × 272','V15 Ultra','v','v15'],
- ['Firmware R23','5″ · 800 × 480','TX16S MK3','mk3','mk3'],
- ['Firmware R23','5″ · 800 × 480','TX16S MK3 Max','max','max']
+ ['Firmware R23','5″ · 800 × 480','TX16S MK3 Max','max','max'],
+ ['Firmware R24','3,5″ · 480 × 320','Jumper T15','tx','t15'],
+ ['Firmware R24','4,3″ · 480 × 272','Jumper T16','v','t16']
 ]
 const guides=Array.from(document.querySelectorAll('[data-guide]'))
 const txStep=$('#entry').textContent
@@ -62,6 +63,12 @@ function guide(i){
  $('#device-link').textContent=i===1?'Guía completa de la V15 →':'Versiones compatibles →'
  $('#chord').textContent=i===0?'Mantén el USB conectado':'Desconecta el USB tras la expulsión'
  $('#entry').textContent=i===0?txStep:'Apaga la '+model+' sin el cable. Mantén '+(i===1?'T4 y T1':'los dos trims horizontales')+' hacia el centro y pulsa el encendido habitual el tiempo que indica la aplicación. Suelta los botones al arrancar. Conecta el USB cuando aparezca «Plug USB cable».'
+ const jumper=i>=3
+ $('#jumper-guide').hidden=!jumper
+ $('.procedure').hidden=jumper
+ $('#device-link').hidden=false
+ $('#jumper-board').textContent=i===3?'Abre Versión y comprueba la placa de tu Jumper. Esta guía sirve para T15, T15 Pro, T15 H7 y T22.':'Comprueba en Versión si tu placa es T16, T18 o T18 H7. Los gestos requieren una pantalla táctil compatible.'
+ $('#jumper-format').textContent=i===3?'La T15 usa BIN. La T15 Pro, la T15 H7 y la T22 usan UF2. Sigue el procedimiento que indique Cabina para tu placa.':'La T16 y la T18 usan BIN. La T18 H7 usa UF2. Sigue el apartado de tu placa.'
  const art=previews[i].cloneNode(true)
  art.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'))
  art.querySelectorAll('defs').forEach(n=>n.remove())
@@ -72,7 +79,7 @@ function guide(i){
  $('#device-art').replaceChildren(art)
  lcd=mode
  $('#lcd').selectedIndex=i
- $('.df-frame').style.aspectRatio=['480 / 320','480 / 272','800 / 480','800 / 480'][i]
+ $('.df-frame').style.aspectRatio={tx:'480 / 320',v:'480 / 272',max:'800 / 480'}[mode]
  showPilot()
 }
 let picked=0
@@ -86,13 +93,13 @@ function pick(n){
  $('.status span').textContent=spec
  $('.spec .finish').hidden=picked!==0
  const aux=$('.spec .down')
- aux.firstChild.data=picked===0?'Probar visor ':'Cómo instalar '
+ aux.firstChild.data=picked===0?'Probar visor ':picked>=3?'Ver detalles ':'Cómo instalar '
  aux.href=picked===0?'Cabina-TX15.html?r=R23':'#instalar'
  guide(picked)
 }
 guides.forEach((btn,i)=>btn.onclick=()=>pick(i))
 function fromLink(){
- const id=location.hash.slice(1)
+ const id=location.hash==='#mk3'?'max':location.hash.slice(1)
  const index=catalog.findIndex(item=>item[4]===id)
  if(index!==-1)pick(index)
 }
@@ -135,6 +142,18 @@ fan.addEventListener('pointerup',e=>{
 })
 for(const picture of document.querySelectorAll('.fan .shell img')){
  const vector=picture.parentElement.querySelector('.outline')
+ if(!vector){
+   const frame=picture.closest('.frame')
+   if(!frame)continue
+   const complete=()=>{
+     frame.classList.toggle('ready',picture.complete&&picture.naturalWidth>0)
+     if(previews[picked].contains(picture))guide(picked)
+   }
+   picture.addEventListener('load',complete)
+   picture.addEventListener('error',complete)
+   complete()
+   continue
+ }
  const update=()=>{
    picture.hidden=picture.complete&&!picture.naturalWidth
    vector.toggleAttribute('hidden',picture.complete&&picture.naturalWidth>0)

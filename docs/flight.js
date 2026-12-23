@@ -35,7 +35,7 @@ const FlightPreview=(()=>{
    })
  }
  function mount(node){
-   const model=node.dataset.flight,v=model==='v15',wide=['mk3','max'].includes(model)
+   const model=node.dataset.flight,v=model==='v15'||model==='t16',wide=['mk3','max'].includes(model)
    const w=wide?534:480,h=v?272:320
    const canvas=document.createElement('canvas')
    canvas.width=w*2;canvas.height=h*2;canvas.style.cssText='display:block;width:100%;height:auto'

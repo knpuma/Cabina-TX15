@@ -2,30 +2,32 @@
 
 [Web y guía de instalación](https://knpuma.github.io/Cabina-TX15/) · [Compatibilidad](https://knpuma.github.io/Cabina-TX15/compatibilidad.html) · [Visor interactivo TX15](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R23#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R23#instrumentos)
 
-## [Firmware R23](https://github.com/knpuma/Cabina-TX15/releases/tag/r23)
+## [Cabina 0.9.9 · Jumper R24](https://github.com/knpuma/Cabina-TX15/releases/tag/r24)
 
-R23 corrige el cabeceo en el horizonte de Instrumentos. Al levantar el morro se ve más cielo. Se mantienen los ajustes de Betaflight y la base compatible de EdgeTX.
+Una aplicación para las emisoras compatibles. Detecta la placa conectada y guarda una copia de los modelos y ajustes antes de instalar. R24 incorpora Jumper. RadioMaster y HelloRadioSky mantienen R23 incluida.
 
-Si ya tienes Cabina 0.9.8, abre **Buscar actualizaciones** antes de hacer la copia. Puedes pasar directamente de R21 a R23. La V15 también puede actualizar desde R22. [Ver los pasos para Mac y Windows](https://knpuma.github.io/Cabina-TX15/#actualizar).
+Si vienes de una versión anterior, descarga la aplicación una vez. Para las siguientes, pulsa **Buscar actualizaciones de Cabina** con el USB desconectado. [Cómo actualizar](https://knpuma.github.io/Cabina-TX15/#actualizar).
 
-## Descarga unificada · 0.9.8 beta 1
+## Descarga unificada · 0.9.9
 
-Elige tu sistema operativo. Cabina detecta por USB la familia de emisora e incluye la R21 y las carátulas. Si usabas la aplicación específica de una emisora, descarga el instalador unificado una vez.
+- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/r24/Cabina-Windows-x64-0.9.9.zip) · Extrae todo el ZIP y abre **Cabina.exe**.
+- [Mac · macOS 14 o posterior, Intel y Apple Silicon](https://github.com/knpuma/Cabina-TX15/releases/download/r24/Cabina-Mac-0.9.9.zip) · Descomprime y arrastra **Cabina.app** a Aplicaciones. La aplicación lleva firma local y carece de notarización de Apple.
 
-- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.8-beta.1/Cabina-Windows-x64-0.9.8.zip) · Extrae todo el ZIP y abre **Cabina.exe**.
-- [Mac · macOS 14 o posterior, Intel y Apple Silicon](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.8-beta.1/Cabina-Mac-0.9.8.zip) · Descomprime y arrastra **Cabina.app** a Aplicaciones. La aplicación lleva firma local y carece de notarización de Apple.
+[Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/r24/SHA256SUMS.txt) · [Notas del instalador](https://github.com/knpuma/Cabina-TX15/releases/tag/r24)
 
-[Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.8-beta.1/SHA256SUMS.txt) · [Notas del instalador](https://github.com/knpuma/Cabina-TX15/releases/tag/v0.9.8-beta.1)
-
-| Emisora | De serie / actualización | Bases EdgeTX | Variantes verificadas por software |
+| Emisora | Incluido | Bases EdgeTX | Variantes verificadas por software |
 | --- | --- | --- | --- |
-| RadioMaster TX15 / Max | R21 → R23 | 9 | 112 |
-| HelloRadioSky V15 Ultra | R21 → R23 | 3 | 14 |
-| RadioMaster TX16S MK3 y MK3 Max | R21 → R23 | 8 | 124 |
+| RadioMaster TX15 / Max | R23 | 9 | 112 |
+| HelloRadioSky V15 Ultra | R23 | 3 | 14 |
+| RadioMaster TX16S MK3 y MK3 Max | R23 | 8 | 124 |
+| Jumper T15 / Pro / H7 | R24 | 9 / 9 / 3 | 71 / 52 / 8 |
+| Jumper T16 | R24 | 9 | 56 |
+| Jumper T18 / H7 | R24 | 9 / 3 | 54 / 6 |
+| Jumper T22 | R24 | 6 | 24 |
 
-Ambas MK3 comparten la misma placa de destino. Sigue la [guía de tu modelo](https://knpuma.github.io/Cabina-TX15/#instalar) con el dron apagado. Guarda una copia verificada y comprueba la placa y la versión antes de instalar. Si no coinciden, guarda el diagnóstico. La instalación escribe el programa y el cargador. Una interrupción puede requerir recuperación mediante DFU.
+Ambas MK3 comparten la misma placa de destino. Sigue la [guía de tu modelo](https://knpuma.github.io/Cabina-TX15/#instalar) con el dron apagado. Guarda una copia verificada y comprueba la placa y la versión antes de instalar. Si no coinciden, guarda el diagnóstico. En UF2 se escriben el programa y el cargador. En las Jumper BIN, Cabina prepara el archivo y la escritura se confirma en la radio desde **Write Firmware**. Una interrupción puede requerir recuperación mediante DFU.
 
-Tras instalar R23, comprueba **Cabina R23**, la versión de EdgeTX y los créditos en **Ajustes → Versión**.
+Tras instalar, comprueba **Cabina R24 en Jumper o R23 en las demás**, la versión de EdgeTX y los créditos en **Ajustes → Versión**.
 
 ## Visor TX15
 
@@ -47,4 +49,6 @@ Los pilotos mueven las extremidades y los accesorios por separado. Prueba la buf
 
 El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx), bajo GPLv2. Los kits incluyen los árboles originales, los cambios y las instrucciones de reconstrucción.
 
-[TX15 R23](https://github.com/knpuma/Cabina-TX15/releases/download/r23/Cabina-TX15-Fuentes-R23.zip) · [V15 R23](https://github.com/knpuma/Cabina-TX15/releases/download/r23/Cabina-V15-Fuentes-R23.zip) · [TX16S MK3 y MK3 Max R23](https://github.com/knpuma/Cabina-TX15/releases/download/r23/Cabina-TX16SMK3-Fuentes-R23.zip) · [Aplicaciones Windows y Mac](https://github.com/knpuma/Cabina-TX15/releases/download/v0.9.8-beta.1/Cabina-Apps-Fuentes-0.9.8.zip)
+[TX15 R23](https://github.com/knpuma/Cabina-TX15/releases/download/r23/Cabina-TX15-Fuentes-R23.zip) · [V15 R23](https://github.com/knpuma/Cabina-TX15/releases/download/r23/Cabina-V15-Fuentes-R23.zip) · [TX16S MK3 y MK3 Max R23](https://github.com/knpuma/Cabina-TX15/releases/download/r23/Cabina-TX16SMK3-Fuentes-R23.zip) · [Aplicaciones Windows y Mac](https://github.com/knpuma/Cabina-TX15/releases/download/r24/Cabina-Apps-Fuentes-0.9.9.zip)
+
+[Jumper R24 · fuentes y compilación](https://github.com/knpuma/Cabina-TX15/releases/download/r24/Cabina-Jumper-Fuentes-R24.zip)
