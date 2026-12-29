@@ -22,8 +22,8 @@ group('data-color',b=>{
 })
 for(const el of document.querySelectorAll('.steps details'))el.ontoggle=()=>{
  if(!el.open)return
- $('#example').href='Cabina-TX15.html?r=R27'+el.dataset.href
- $('#example img').src=el.dataset.img+'.png?v=2'
+ $('#example').href='Cabina-TX15.html?r=R28'+el.dataset.href
+ $('#example img').src=el.dataset.img+'.png?v=R28'
  $('#example img').alt=el.querySelector('summary').textContent
 }
 
@@ -31,7 +31,7 @@ let girl=0,sky=0,lcd="tx",paused=matchMedia("(prefers-reduced-motion: reduce)").
 const film=$('#df-film')
 function showPilot(){
  const id=sky*3+girl
- $('#try-df').href='Cabina-TX15.html?r=R27&piloto='+id+'#dragonfly'
+ $('#try-df').href='Cabina-TX15.html?r=R28&piloto='+id+'#dragonfly'
  film.ariaLabel=Dragonfly.names[girl]+' en '+Dragonfly.worlds[sky]
  $('#freeze').textContent=paused?'Reproducir':'Pausar'
  $('#freeze').ariaLabel=$('#freeze').textContent+' animación'
@@ -45,11 +45,11 @@ showPilot()
 
 // The visual order rotates separately from the accessible model selector.
 const catalog=[
- ['Firmware R27','3,5″ · 480 × 320 · ELRS interno','TX15 Max','tx','tx15'],
- ['Firmware R27','4,3″ · 480 × 272','V15 Ultra','v','v15'],
- ['Firmware R27','5″ · 800 × 480','TX16S MK3 Max','max','max'],
- ['Firmware R27','3,5″ · 480 × 320','Jumper T15','tx','t15'],
- ['Firmware R27','4,3″ · 480 × 272','Jumper T16','v','t16']
+ ['Firmware R28','3,5″ · 480 × 320 · ELRS interno','TX15 Max','tx','tx15'],
+ ['Firmware R28','4,3″ · 480 × 272','V15 Ultra','v','v15'],
+ ['Firmware R28','5″ · 800 × 480','TX16S MK3 Max','max','max'],
+ ['Firmware R28','3,5″ · 480 × 320','Jumper T15','tx','t15'],
+ ['Firmware R28','4,3″ · 480 × 272','Jumper T16','v','t16']
 ]
 const guides=Array.from(document.querySelectorAll('[data-guide]'))
 const txStep=$('#entry').textContent
@@ -94,7 +94,7 @@ function pick(n){
  $('.spec .finish').hidden=picked!==0
  const aux=$('.spec .down')
  aux.firstChild.data=picked===0?'Probar visor ':picked>=3?'Ver detalles ':'Cómo instalar '
- aux.href=picked===0?'Cabina-TX15.html?r=R27':'#instalar'
+ aux.href=picked===0?'Cabina-TX15.html?r=R28':'#instalar'
  guide(picked)
 }
 guides.forEach((btn,i)=>btn.onclick=()=>pick(i))
@@ -102,6 +102,11 @@ function fromLink(){
  const id=location.hash==='#mk3'?'max':location.hash.slice(1)
  const index=catalog.findIndex(item=>item[4]===id)
  if(index!==-1)pick(index)
+ if(['ayuda-motores','cortes-motores','diagnostico-motores'].includes(id)){
+   const help=document.getElementById(id)
+   help.open=true
+   requestAnimationFrame(()=>help.scrollIntoView({block:'start'}))
+ }
 }
 pick(0)
 fromLink()
