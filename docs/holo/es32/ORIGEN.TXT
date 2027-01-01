@@ -1,0 +1,18 @@
+España · © OpenStreetMap contributors · https://www.openstreetmap.org/copyright
+Extractos de https://download.geofabrik.de/ · Base derivada bajo ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/
+{
+  "canary-islands": {
+    "ways": 598208,
+    "skipped": 0,
+    "source": "canary-islands-261231.osm.pbf",
+    "sha256": "ffb7efc9b0861965e8e3b6d1bbc8ceebb18ad3d3e9c688847ad7c05d5973182a"
+  },
+  "spain": {
+    "ways": 12616051,
+    "skipped": 0,
+    "source": "spain-261231.osm.pbf",
+    "sha256": "bb3cb845ecb6513d6a39c284272d59b61ed48e7975badea48fc799a96906d3b0"
+  },
+  "tiles": 162105,
+  "bytes": 418822656
+}
