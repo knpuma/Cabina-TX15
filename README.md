@@ -2,9 +2,9 @@
 
 [Web y guía de instalación](https://knpuma.github.io/Cabina-TX15/) · [Compatibilidad](https://knpuma.github.io/Cabina-TX15/compatibilidad.html) · [Visor interactivo TX15](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R32#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R32#instrumentos)
 
-## [Cabina 0.9.18 · R32](https://github.com/knpuma/Cabina-TX15/releases/tag/r32)
+## [Cabina 0.9.19 · Publicación R32.1 · Firmware R32](https://github.com/knpuma/Cabina-TX15/releases/tag/r32.1)
 
-Cabina incluye el mapa de España en ambos instaladores. Reserva 480 MB adicionales en la emisora. En **Ajustes → Interfaz → Holo**, toca el dron para abrir el mapa con señal GPS. [Guía de mapas](https://knpuma.github.io/Cabina-TX15/#ayuda-mapa) · [Probar Holo](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R32&mapa=es#holo)
+Cabina incluye el mapa de España en ambos instaladores. Cabina elige automáticamente el mayor detalle que cabe en la emisora y mantiene la cobertura de toda España. En **Ajustes → Interfaz → Holo**, toca el dron para abrir el mapa con señal GPS. [Guía de mapas](https://knpuma.github.io/Cabina-TX15/#ayuda-mapa) · [Probar Holo](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R32&mapa=es#holo)
 
 En **Mapa de vuelo**, la opción **Instalar España con el firmware** está activada de serie. Puedes desmarcarla o copiar España más adelante con R32. El mapa de España funciona sin conexión. Solo la descarga manual de zonas envía sus límites a Overpass. CVHOLO.MAP tiene prioridad dentro de sus límites. Cartografía © [colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL.
 
@@ -18,12 +18,12 @@ Una aplicación para las emisoras compatibles. Detecta la placa conectada y guar
 
 Si tienes una versión anterior, abre Cabina sin USB y pulsa **Buscar actualizaciones de Cabina** una última vez. Desde 0.9.16 usa **Actualizar Cabina y firmware** al inicio o **Actualizar** en la pantalla de tu emisora. Confirma el reinicio con el USB desconectado. Para grabar la emisora se mantiene la copia y la confirmación. [Cómo actualizar](https://knpuma.github.io/Cabina-TX15/#actualizar).
 
-## Descarga unificada · 0.9.18
+## Descarga unificada · 0.9.19
 
-- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/r32/Cabina-Windows-x64-0.9.18.zip) · Extrae todo el ZIP y abre **Cabina.exe**.
-- [Mac · macOS 14 o posterior, Intel y Apple Silicon](https://github.com/knpuma/Cabina-TX15/releases/download/r32/Cabina-Mac-0.9.18.zip) · Descomprime y arrastra **Cabina.app** a Aplicaciones. La aplicación lleva firma local y carece de notarización de Apple.
+- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/r32.1/Cabina-Windows-x64-0.9.19.zip) · Extrae todo el ZIP y abre **Cabina.exe**.
+- [Mac · macOS 14 o posterior, Intel y Apple Silicon](https://github.com/knpuma/Cabina-TX15/releases/download/r32.1/Cabina-Mac-0.9.19.zip) · Descomprime y arrastra **Cabina.app** a Aplicaciones. La aplicación lleva firma local y carece de notarización de Apple.
 
-[Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/r32/SHA256SUMS.txt) · [Notas del instalador](https://github.com/knpuma/Cabina-TX15/releases/tag/r32)
+[Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/r32.1/SHA256SUMS.txt) · [Notas del instalador](https://github.com/knpuma/Cabina-TX15/releases/tag/r32.1)
 
 | Emisora | Incluido | Bases EdgeTX | Variantes verificadas por software |
 | --- | --- | --- | --- |
@@ -61,6 +61,6 @@ Los pilotos mueven las extremidades y los accesorios por separado. Prueba la buf
 
 El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx), bajo GPLv2. Los kits incluyen los árboles originales, los cambios y las instrucciones de reconstrucción.
 
-[TX15 R32](https://github.com/knpuma/Cabina-TX15/releases/download/r32/Cabina-TX15-Fuentes-R32.zip) · [V15 R32](https://github.com/knpuma/Cabina-TX15/releases/download/r32/Cabina-V15-Fuentes-R32.zip) · [TX16S MK3 y MK3 Max R32](https://github.com/knpuma/Cabina-TX15/releases/download/r32/Cabina-TX16SMK3-Fuentes-R32.zip) · [Aplicaciones Windows y Mac](https://github.com/knpuma/Cabina-TX15/releases/download/r32/Cabina-Apps-Fuentes-0.9.18.zip)
+[TX15 R32](https://github.com/knpuma/Cabina-TX15/releases/download/r32.1/Cabina-TX15-Fuentes-R32.zip) · [V15 R32](https://github.com/knpuma/Cabina-TX15/releases/download/r32.1/Cabina-V15-Fuentes-R32.zip) · [TX16S MK3 y MK3 Max R32](https://github.com/knpuma/Cabina-TX15/releases/download/r32.1/Cabina-TX16SMK3-Fuentes-R32.zip) · [Aplicaciones Windows y Mac](https://github.com/knpuma/Cabina-TX15/releases/download/r32.1/Cabina-Apps-Fuentes-0.9.19.zip)
 
-[Jumper R32 · fuentes y compilación](https://github.com/knpuma/Cabina-TX15/releases/download/r32/Cabina-Jumper-Fuentes-R32.zip)
+[Jumper R32 · fuentes y compilación](https://github.com/knpuma/Cabina-TX15/releases/download/r32.1/Cabina-Jumper-Fuentes-R32.zip)
