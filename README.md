@@ -2,7 +2,9 @@
 
 [Web y guía de instalación](https://knpuma.github.io/Cabina-TX15/) · [Compatibilidad](https://knpuma.github.io/Cabina-TX15/compatibilidad.html) · [Visor interactivo TX15](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R30#radio) · [Instrumentos](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R30#instrumentos)
 
-## [Cabina 0.9.15 · R30](https://github.com/knpuma/Cabina-TX15/releases/tag/r30)
+## [Cabina 0.9.16 · R30](https://github.com/knpuma/Cabina-TX15/releases/tag/r30.1)
+
+La entrega R30.1 actualiza las aplicaciones de Mac y Windows. El botón **Actualizar** comprueba Cabina y el firmware de todas las emisoras en una sola operación. Se mantienen los bancos verificados de R30.
 
 La R30 identifica por color cada sección de Betaflight. En Windows, Cabina reintenta la lectura inicial si el archivo está ocupado y muestra avisos específicos para la copia.
 
@@ -14,14 +16,14 @@ Una aplicación para las emisoras compatibles. Detecta la placa conectada y guar
 
 [Configurar Betaflight y ExpressLRS](https://knpuma.github.io/Cabina-TX15/#ayuda-motores) · [Probar Motores en el visor](https://knpuma.github.io/Cabina-TX15/Cabina-TX15.html?r=R30#motores)
 
-Si ya tienes el actualizador, pulsa **Buscar actualizaciones de Cabina** con el USB desconectado. [Cómo actualizar](https://knpuma.github.io/Cabina-TX15/#actualizar).
+Si tienes una versión anterior, abre Cabina sin USB y pulsa **Buscar actualizaciones de Cabina** una última vez. Desde 0.9.16 usa **Actualizar Cabina y firmware** al inicio o **Actualizar** en la pantalla de tu emisora. Confirma el reinicio con el USB desconectado. Para grabar la emisora se mantiene la copia y la confirmación. [Cómo actualizar](https://knpuma.github.io/Cabina-TX15/#actualizar).
 
-## Descarga unificada · 0.9.15
+## Descarga unificada · 0.9.16
 
-- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/r30/Cabina-Windows-x64-0.9.15.zip) · Extrae todo el ZIP y abre **Cabina.exe**.
-- [Mac · macOS 14 o posterior, Intel y Apple Silicon](https://github.com/knpuma/Cabina-TX15/releases/download/r30/Cabina-Mac-0.9.15.zip) · Descomprime y arrastra **Cabina.app** a Aplicaciones. La aplicación lleva firma local y carece de notarización de Apple.
+- [Windows x64](https://github.com/knpuma/Cabina-TX15/releases/download/r30.1/Cabina-Windows-x64-0.9.16.zip) · Extrae todo el ZIP y abre **Cabina.exe**.
+- [Mac · macOS 14 o posterior, Intel y Apple Silicon](https://github.com/knpuma/Cabina-TX15/releases/download/r30.1/Cabina-Mac-0.9.16.zip) · Descomprime y arrastra **Cabina.app** a Aplicaciones. La aplicación lleva firma local y carece de notarización de Apple.
 
-[Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/r30/SHA256SUMS.txt) · [Notas del instalador](https://github.com/knpuma/Cabina-TX15/releases/tag/r30)
+[Huellas SHA-256](https://github.com/knpuma/Cabina-TX15/releases/download/r30.1/SHA256SUMS.txt) · [Notas del instalador](https://github.com/knpuma/Cabina-TX15/releases/tag/r30.1)
 
 | Emisora | Incluido | Bases EdgeTX | Variantes verificadas por software |
 | --- | --- | --- | --- |
@@ -59,6 +61,6 @@ Los pilotos mueven las extremidades y los accesorios por separado. Prueba la buf
 
 El firmware deriva de [EdgeTX](https://github.com/EdgeTX/edgetx), bajo GPLv2. Los kits incluyen los árboles originales, los cambios y las instrucciones de reconstrucción.
 
-[TX15 R30](https://github.com/knpuma/Cabina-TX15/releases/download/r30/Cabina-TX15-Fuentes-R30.zip) · [V15 R30](https://github.com/knpuma/Cabina-TX15/releases/download/r30/Cabina-V15-Fuentes-R30.zip) · [TX16S MK3 y MK3 Max R30](https://github.com/knpuma/Cabina-TX15/releases/download/r30/Cabina-TX16SMK3-Fuentes-R30.zip) · [Aplicaciones Windows y Mac](https://github.com/knpuma/Cabina-TX15/releases/download/r30/Cabina-Apps-Fuentes-0.9.15.zip)
+[TX15 R30](https://github.com/knpuma/Cabina-TX15/releases/download/r30.1/Cabina-TX15-Fuentes-R30.zip) · [V15 R30](https://github.com/knpuma/Cabina-TX15/releases/download/r30.1/Cabina-V15-Fuentes-R30.zip) · [TX16S MK3 y MK3 Max R30](https://github.com/knpuma/Cabina-TX15/releases/download/r30.1/Cabina-TX16SMK3-Fuentes-R30.zip) · [Aplicaciones Windows y Mac](https://github.com/knpuma/Cabina-TX15/releases/download/r30.1/Cabina-Apps-Fuentes-0.9.16.zip)
 
-[Jumper R30 · fuentes y compilación](https://github.com/knpuma/Cabina-TX15/releases/download/r30/Cabina-Jumper-Fuentes-R30.zip)
+[Jumper R30 · fuentes y compilación](https://github.com/knpuma/Cabina-TX15/releases/download/r30.1/Cabina-Jumper-Fuentes-R30.zip)
